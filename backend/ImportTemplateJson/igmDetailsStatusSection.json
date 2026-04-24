@@ -1,0 +1,152 @@
+[
+    {
+        "key": "amendCode",
+        "value": "IGM Filing Type",
+        "subSection": "IGM Details Status",
+        "primaryLevel": "job"
+    },
+    {
+        "key": "filingType",
+        "value": "IGM Amendment Code",
+        "subSection": "IGM Details Status",
+        "primaryLevel": "job"
+    },
+    {
+        "key": "gatewayIgmNo",
+        "value": "Gateway IGM No",
+        "subSection": "IGM Details Status",
+        "primaryLevel": "job"
+    },
+    {
+        "key": "gatewayIgmDate",
+        "value": "Gateway IGM Date",
+        "subSection": "IGM Details Status",
+        "primaryLevel": "job"
+    },
+    {
+        "key": "gatewayPortCode",
+        "value": "Gateway Port Code",
+        "subSection": "IGM Details Status",
+        "primaryLevel": "job"
+    },
+    {
+        "key": "igmNo",
+        "value": "IGM Number",
+        "subSection": "IGM Details Status",
+        "primaryLevel": "job"
+    },
+    {
+        "key": "igmDate",
+        "value": "IGM Date",
+        "subSection": "IGM Details Status",
+        "primaryLevel": "job"
+    },
+    {
+        "key": "inwardDate",
+        "value": "Inward Date",
+        "subSection": "IGM Details Status",
+        "primaryLevel": "job"
+    },
+    {
+        "key": "mawbOrMblNo",
+        "value": "MAWB/MBL No",
+        "subSection": "IGM Details Status",
+        "primaryLevel": "job"
+    },
+    {
+        "key": "mawbOrMblDate",
+        "value": "MAWB/MBL Date",
+        "subSection": "IGM Details Status",
+        "primaryLevel": "job"
+    },
+    {
+        "key": "hawbOrHblNo",
+        "value": "HAWB/HBL No",
+        "subSection": "IGM Details Status",
+        "primaryLevel": "job"
+    },
+    {
+        "key": "hawbOrHblDate",
+        "value": "HAWB/HBL Date",
+        "subSection": "IGM Details Status",
+        "primaryLevel": "job"
+    },
+    {
+        "key": "totalNoOfPackages",
+        "value": "Total No Of Packages",
+        "subSection": "IGM Details Status",
+        "primaryLevel": "job"
+    },
+    {
+        "key": "packageCode",
+        "value": "IGM Package Code",
+        "subSection": "IGM Details Status",
+        "primaryLevel": "job"
+    },
+    {
+        "key": "grossWeight",
+        "value": "Gross Weight",
+        "subSection": "IGM Details Status",
+        "primaryLevel": "job"
+    },
+    {
+        "key": "unitQtyCode",
+        "value": "Unit Quantity Code",
+        "subSection": "IGM Details Status",
+        "primaryLevel": "lineItem"
+    },
+    {
+        "key": "marksAndNos1",
+        "value": "Marks & Numbers 1",
+        "subSection": "IGM Details Status",
+        "primaryLevel": "job"
+    },
+    {
+        "key": "marksAndNos2",
+        "value": "Marks & Numbers 2",
+        "subSection": "IGM Details Status",
+        "primaryLevel": "job"
+    },
+    {
+        "key": "marksAndNos3",
+        "value": "Marks & Numbers 3",
+        "subSection": "IGM Details Status",
+        "primaryLevel": "job"
+    },
+    {
+        "key": "chargeableWeight",
+        "value": "Chargeable Weight",
+        "subSection": "IGM Details Status",
+        "primaryLevel": "job"
+    },
+    {
+        "key": "eta",
+        "value": "ETA",
+        "subSection": "IGM Details Status",
+        "primaryLevel": "job"
+    },
+    {
+        "key": "bkVesselFlt",
+        "value": "BK Vessel FLT",
+        "subSection": "IGM Details Status",
+        "primaryLevel": "job"
+    },
+    {
+        "key": "bkVoyage",
+        "value": "BK Voyage",
+        "subSection": "IGM Details Status",
+        "primaryLevel": "job"
+    },
+    {
+        "key": "carrierCode",
+        "value": "Carrier Code",
+        "subSection": "IGM Details Status",
+        "primaryLevel": "job"
+    },
+    {
+        "key": "cargoType",
+        "value": "Cargo Type",
+        "subSection": "IGM Details Status",
+        "primaryLevel": "job"
+    }
+]

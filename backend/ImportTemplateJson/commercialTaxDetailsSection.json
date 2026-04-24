@@ -1,0 +1,20 @@
+[
+    {
+        "key": "stateCode",
+        "value": "State Code",
+        "subSection": "Commercial Tax Details",
+        "primaryLevel": "job"
+    },
+    {
+        "key": "commercialTaxType",
+        "value": "Commercial Tax Type",
+        "subSection": "Commercial Tax Details",
+        "primaryLevel": "job"
+    },
+    {
+        "key": "commercialTaxRegistrationNo",
+        "value": "Commercial Tax Registration No",
+        "subSection": "Commercial Tax Details",
+        "primaryLevel": "job"
+    }
+]

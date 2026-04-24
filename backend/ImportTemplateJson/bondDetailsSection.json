@@ -1,0 +1,20 @@
+[
+    {
+        "key": "bondNo",
+        "value": "Bond Number",
+        "subSection": "Bond Details",
+        "primaryLevel": "job"
+    },
+    {
+        "key": "bondCode",
+        "value": "Bond Code",
+        "subSection": "Bond Details",
+        "primaryLevel": "job"
+    },
+    {
+        "key": "bondPort",
+        "value": "Bond Port",
+        "subSection": "Bond Details",
+        "primaryLevel": "job"
+    }
+]

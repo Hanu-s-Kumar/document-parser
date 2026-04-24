@@ -1,0 +1,20 @@
+[
+    {
+        "key": "zTypeBeNumber",
+        "value": "Z Type BE Number",
+        "subSection": "SEZ-Z Type Details",
+        "primaryLevel": "lineItem"
+    },
+    {
+        "key": "zTypeBeDate",
+        "value": "Z Type BE Date",
+        "subSection": "SEZ-Z Type Details",
+        "primaryLevel": "lineItem"
+    },
+    {
+        "key": "zBeLocationCode",
+        "value": "Z BE Filed Location Code",
+        "subSection": "SEZ-Z Type Details",
+        "primaryLevel": "lineItem"
+    }
+]

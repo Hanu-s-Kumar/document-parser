@@ -1,0 +1,38 @@
+[
+    {
+        "key": "batchIdentifier",
+        "value": "Batch Identifier",
+        "subSection": "Single Window Production",
+        "primaryLevel": "lineItem"
+    },
+    {
+        "key": "batchQty",
+        "value": "Batch Qty",
+        "subSection": "Single Window Production",
+        "primaryLevel": "lineItem"
+    },
+    {
+        "key": "unitQtyCode",
+        "value": "Unit Qty Code",
+        "subSection": "Single Window Production",
+        "primaryLevel": "lineItem"
+    },
+    {
+        "key": "dateofMfg",
+        "value": "Date of Mfg",
+        "subSection": "Single Window Production",
+        "primaryLevel": "lineItem"
+    },
+    {
+        "key": "dateofExpiry",
+        "value": "Date of Expiry",
+        "subSection": "Single Window Production",
+        "primaryLevel": "lineItem"
+    },
+    {
+        "key": "bestBefore",
+        "value": "Best Before",
+        "subSection": "Single Window Production",
+        "primaryLevel": "lineItem"
+    }
+]

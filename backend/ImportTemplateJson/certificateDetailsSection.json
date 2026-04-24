@@ -1,0 +1,38 @@
+[
+    {
+        "key": "certificateNo",
+        "value": "Certificate No",
+        "subSection": "Certificate Details",
+        "primaryLevel": "job"
+    },
+    {
+        "key": "certificateType",
+        "value": "Certificate Type",
+        "subSection": "Certificate Details",
+        "primaryLevel": "job"
+    },
+    {
+        "key": "date",
+        "value": "Date",
+        "subSection": "Certificate Details",
+        "primaryLevel": "job"
+    },
+    {
+        "key": "certificateCommissionRate",
+        "value": "Commissionerate",
+        "subSection": "Certificate Details",
+        "primaryLevel": "job"
+    },
+    {
+        "key": "certificateRange",
+        "value": "Range",
+        "subSection": "Certificate Details",
+        "primaryLevel": "job"
+    },
+    {
+        "key": "certificateDivison",
+        "value": "Division",
+        "subSection": "Certificate Details",
+        "primaryLevel": "job"
+    }
+]

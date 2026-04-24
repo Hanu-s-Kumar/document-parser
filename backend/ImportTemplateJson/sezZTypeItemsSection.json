@@ -1,0 +1,32 @@
+[
+    {
+        "key": "zTypeBeNumber",
+        "value": "List Z Type BE Number",
+        "subSection": "List of SEZ - Z Type Items",
+        "primaryLevel": "lineItem"
+    },
+    {
+        "key": "zTypeBeInvoiceSrNo",
+        "value": "Invoice Sr No",
+        "subSection": "List of SEZ - Z Type Items",
+        "primaryLevel": "lineItem"
+    },
+    {
+        "key": "zTypeBeItemSrNo",
+        "value": "Item Sr No",
+        "subSection": "List of SEZ - Z Type Items",
+        "primaryLevel": "lineItem"
+    },
+    {
+        "key": "zTypeBeQuantity",
+        "value": "Quantity",
+        "subSection": "List of SEZ - Z Type Items",
+        "primaryLevel": "lineItem"
+    },
+    {
+        "key": "zTypeBeUqc",
+        "value": "Unit Quantity Code",
+        "subSection": "List of SEZ - Z Type Items",
+        "primaryLevel": "lineItem"
+    }
+]

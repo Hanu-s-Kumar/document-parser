@@ -1,0 +1,74 @@
+[
+    {
+        "key": "hssImporterName",
+        "value": "HSS Importer Name",
+        "subSection": "HSS",
+        "primaryLevel": "job"
+    },
+    {
+        "key": "hssImporterImporterId",
+        "value": "HSS Importer Id",
+        "subSection": "HSS",
+        "primaryLevel": "job"
+    },
+    {
+        "key": "hssImporterIecCode",
+        "value": "HSS IEC Code",
+        "subSection": "HSS",
+        "primaryLevel": "job"
+    },
+    {
+        "key": "hssImporterBranch",
+        "value": "HSS Branch",
+        "subSection": "HSS",
+        "primaryLevel": "job"
+    },
+    {
+        "key": "hssImporterAddress",
+        "value": "HSS Address 1",
+        "subSection": "HSS",
+        "primaryLevel": "job"
+    },
+    {
+        "key": "hssImporterAddress2",
+        "value": "HSS Address 2",
+        "subSection": "HSS",
+        "primaryLevel": "job"
+    },
+    {
+        "key": "hssImporterCity",
+        "value": "HSS City",
+        "subSection": "HSS",
+        "primaryLevel": "job"
+    },
+    {
+        "key": "hssImporterState",
+        "value": "HSS State",
+        "subSection": "HSS",
+        "primaryLevel": "job"
+    },
+    {
+        "key": "hssImporterPincode",
+        "value": "HSS Pincode",
+        "subSection": "HSS",
+        "primaryLevel": "job"
+    },
+    {
+        "key": "hssImporterCountry",
+        "value": "HSS Country",
+        "subSection": "HSS",
+        "primaryLevel": "job"
+    },
+    {
+        "key": "hssImporterAdCode",
+        "value": "HSS Ad Code",
+        "subSection": "HSS",
+        "primaryLevel": "job"
+    },
+    {
+        "key": "precedingLevel",
+        "value": "HSS Preceding Level",
+        "subSection": "HSS",
+        "primaryLevel": "job"
+    }
+]

@@ -1,0 +1,50 @@
+[
+    {
+        "key": "licenceRegistrationNo",
+        "value": "License Registration No",
+        "subSection": "EXIM Scheme",
+        "primaryLevel": "lineItem"
+    },
+    {
+        "key": "itemSlNoInLicense",
+        "value": "Item Sr No In License",
+        "subSection": "EXIM Scheme",
+        "primaryLevel": "lineItem"
+    },
+    {
+        "key": "licenceRegistrationDate",
+        "value": "License Registration Date",
+        "subSection": "EXIM Scheme",
+        "primaryLevel": "lineItem"
+    },
+    {
+        "key": "raOrLicenceRegistrationPort",
+        "value": "RA/License Registration Po",
+        "subSection": "EXIM Scheme",
+        "primaryLevel": "lineItem"
+    },
+    {
+        "key": "debitValue",
+        "value": "Debit Value",
+        "subSection": "EXIM Scheme",
+        "primaryLevel": "lineItem"
+    },
+    {
+        "key": "debitQty",
+        "value": "Debit Quantity",
+        "subSection": "EXIM Scheme",
+        "primaryLevel": "lineItem"
+    },
+    {
+        "key": "debitUom",
+        "value": "Debit Uom",
+        "subSection": "EXIM Scheme",
+        "primaryLevel": "lineItem"
+    },
+    {
+        "key": "debitDuty",
+        "value": "Debit Duty",
+        "subSection": "EXIM Scheme",
+        "primaryLevel": "lineItem"
+    }
+]

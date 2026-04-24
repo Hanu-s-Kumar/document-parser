@@ -1,0 +1,878 @@
+[
+    {
+        "key": "invoiceSlNo",
+        "value": "Invoice Sr No",
+        "subSection": "Invoice Particulars",
+        "primaryLevel": "invoice"
+    },
+    {
+        "key": "wareHouseInvSlNo",
+        "value": "Warehouse Invoice Sr No",
+        "subSection": "Invoice Particulars",
+        "primaryLevel": "invoice"
+    },
+    {
+        "key": "invoiceNo",
+        "value": "Invoice Number",
+        "subSection": "Invoice Particulars",
+        "primaryLevel": "invoice"
+    },
+    {
+        "key": "invoiceDate",
+        "value": "Invoice Date",
+        "subSection": "Invoice Particulars",
+        "primaryLevel": "invoice"
+    },
+    {
+        "key": "commonDescription",
+        "value": "Common Description",
+        "subSection": "Invoice Particulars",
+        "primaryLevel": "invoice"
+    },
+    {
+        "key": "invoiceAssessableValue",
+        "value": "Invoice Assessable Value",
+        "subSection": "Invoice Value",
+        "primaryLevel": "invoice"
+    },
+    {
+        "key": "miscellaneousValue",
+        "value": "Miscellaneous Value",
+        "subSection": "Invoice Value",
+        "primaryLevel": "invoice"
+    },
+    {
+        "key": "loadingValue",
+        "value": "Loading Value",
+        "subSection": "Invoice Value",
+        "primaryLevel": "invoice"
+    },
+    {
+        "key": "freightValueInInr",
+        "value": "Freight Value In Inr",
+        "subSection": "Invoice Value",
+        "primaryLevel": "invoice"
+    },
+    {
+        "key": "insuranceValueInInr",
+        "value": "Insurance Value In Inr",
+        "subSection": "Invoice Value",
+        "primaryLevel": "invoice"
+    },
+    {
+        "key": "freightValueInFC",
+        "value": "Freight Value In FC",
+        "subSection": "Invoice Value",
+        "primaryLevel": "invoice"
+    },
+    {
+        "key": "insuranceValueInFC",
+        "value": "Insurance Value In FC",
+        "subSection": "Invoice Value",
+        "primaryLevel": "invoice"
+    },
+    {
+        "key": "miscValueInFc",
+        "value": "Misc Value In Fc",
+        "subSection": "Invoice Value",
+        "primaryLevel": "invoice"
+    },
+    {
+        "key": "hssValue",
+        "value": "Hss Value",
+        "subSection": "Invoice Value",
+        "primaryLevel": "invoice"
+    },
+    {
+        "key": "svbValue",
+        "value": "Svb Value",
+        "subSection": "Invoice Value",
+        "primaryLevel": "invoice"
+    },
+    {
+        "key": "IgstCompCessTotal",
+        "value": "Igst Comp Cess Total",
+        "subSection": "Invoice Duty",
+        "primaryLevel": "invoice"
+    },
+    {
+        "key": "totalSvbLoadOnDuty",
+        "value": "Total Svb Load On Duty",
+        "subSection": "Invoice Duty",
+        "primaryLevel": "invoice"
+    },
+    {
+        "key": "totalIgstDuty",
+        "value": "Total Igst Duty",
+        "subSection": "Invoice Duty",
+        "primaryLevel": "invoice"
+    },
+    {
+        "key": "totalCessDuty",
+        "value": "Total Cess Duty",
+        "subSection": "Invoice Duty",
+        "primaryLevel": "invoice"
+    },
+    {
+        "key": "itemTotalValue",
+        "value": "Item Total Value",
+        "subSection": "Invoice Value",
+        "primaryLevel": "invoice"
+    },
+    {
+        "key": "supplierName",
+        "value": "Supplier Name",
+        "subSection": "Invoice Supplier Details",
+        "primaryLevel": "invoice"
+    },
+    {
+        "key": "supplierId",
+        "value": "Supplier Id",
+        "subSection": "Invoice Supplier Details",
+        "primaryLevel": "invoice"
+    },
+    {
+        "key": "supplierBranch",
+        "value": "Supplier Branch",
+        "subSection": "Invoice Supplier Details",
+        "primaryLevel": "invoice"
+    },
+    {
+        "key": "supplierAddress1",
+        "value": "Supplier Address 1",
+        "subSection": "Invoice Supplier Details",
+        "primaryLevel": "invoice"
+    },
+    {
+        "key": "supplierAddress2",
+        "value": "Supplier Address 2",
+        "subSection": "Invoice Supplier Details",
+        "primaryLevel": "invoice"
+    },
+    {
+        "key": "supplierAddress3",
+        "value": "Supplier Address 3",
+        "subSection": "Invoice Supplier Details",
+        "primaryLevel": "invoice"
+    },
+    {
+        "key": "supplierCity",
+        "value": "Supplier City",
+        "subSection": "Invoice Supplier Details",
+        "primaryLevel": "invoice"
+    },
+    {
+        "key": "supplierPinCode",
+        "value": "Supplier Pin Code",
+        "subSection": "Invoice Supplier Details",
+        "primaryLevel": "invoice"
+    },
+    {
+        "key": "supplierState",
+        "value": "Supplier State",
+        "subSection": "Invoice Supplier Details",
+        "primaryLevel": "invoice"
+    },
+    {
+        "key": "supplierCountry",
+        "value": "Supplier Country",
+        "subSection": "Invoice Supplier Details",
+        "primaryLevel": "invoice"
+    },
+    {
+        "key": "buyerName",
+        "value": "Buyer Name",
+        "subSection": "Invoice Buyer Details",
+        "primaryLevel": "invoice"
+    },
+    {
+        "key": "buyerID",
+        "value": "Buyer ID",
+        "subSection": "Invoice Buyer Details",
+        "primaryLevel": "invoice"
+    },
+    {
+        "key": "buyerBranch",
+        "value": "Buyer Branch",
+        "subSection": "Invoice Buyer Details",
+        "primaryLevel": "invoice"
+    },
+    {
+        "key": "buyerAddress1",
+        "value": "Buyer Address 1",
+        "subSection": "Invoice Buyer Details",
+        "primaryLevel": "invoice"
+    },
+    {
+        "key": "buyerAddress2",
+        "value": "Buyer Address 2",
+        "subSection": "Invoice Buyer Details",
+        "primaryLevel": "invoice"
+    },
+    {
+        "key": "buyerCity",
+        "value": "Buyer City",
+        "subSection": "Invoice Buyer Details",
+        "primaryLevel": "invoice"
+    },
+    {
+        "key": "buyerPincode",
+        "value": "Buyer Pin Code",
+        "subSection": "Invoice Buyer Details",
+        "primaryLevel": "invoice"
+    },
+    {
+        "key": "buyerState",
+        "value": "Buyer State",
+        "subSection": "Invoice Buyer Details",
+        "primaryLevel": "invoice"
+    },
+    {
+        "key": "buyerCountry",
+        "value": "Buyer Country",
+        "subSection": "Invoice Buyer Details",
+        "primaryLevel": "invoice"
+    },
+    {
+        "key": "buyerIcegateId",
+        "value": "Buyer Icegate Id",
+        "subSection": "Invoice Buyer Details",
+        "primaryLevel": "invoice"
+    },
+    {
+        "key": "termsOfInvoice",
+        "value": "Terms of Invoice",
+        "subSection": "Invoice Particulars",
+        "primaryLevel": "invoice"
+    },
+    {
+        "key": "termsPlace",
+        "value": "Terms Place",
+        "subSection": "Invoice Particulars",
+        "primaryLevel": "invoice"
+    },
+    {
+        "key": "natureOfTransaction",
+        "value": "Nature of Transaction",
+        "subSection": "Invoice Particulars",
+        "primaryLevel": "invoice"
+    },
+    {
+        "key": "paymentTerms",
+        "value": "Payment Terms",
+        "subSection": "Invoice Particulars",
+        "primaryLevel": "invoice"
+    },
+    {
+        "key": "valuationMethodApplicable",
+        "value": "Valuation Method Applicable",
+        "subSection": "Invoice Particulars",
+        "primaryLevel": "invoice"
+    },
+    {
+        "key": "otherRelevantInformation",
+        "value": "Other Relevant Information",
+        "subSection": "Invoice Particulars",
+        "primaryLevel": "invoice"
+    },
+    {
+        "key": "invoiceValue",
+        "value": "Invoice Value",
+        "subSection": "Cost",
+        "primaryLevel": "invoice"
+    },
+    {
+        "key": "invoiceCurrency",
+        "value": "Invoice Currency",
+        "subSection": "Cost",
+        "primaryLevel": "invoice"
+    },
+    {
+        "key": "insuranceValue",
+        "value": "Insurance Value",
+        "subSection": "Invoice Insurance Details",
+        "primaryLevel": "invoice"
+    },
+    {
+        "key": "insuranceCurrency",
+        "value": "Insurance Currency",
+        "subSection": "Invoice Insurance Details",
+        "primaryLevel": "invoice"
+    },
+    {
+        "key": "insuranceRatePercentage",
+        "value": "Insurance Rate Percentage",
+        "subSection": "Invoice Insurance Details",
+        "primaryLevel": "invoice"
+    },
+    {
+        "key": "whetherFreightIsActual",
+        "value": "Whether Freight Is Actual",
+        "subSection": "Invoice Frieght Details",
+        "primaryLevel": "invoice"
+    },
+    {
+        "key": "freightValue",
+        "value": "Freight Value",
+        "subSection": "Invoice Frieght Details",
+        "primaryLevel": "invoice"
+    },
+    {
+        "key": "freightCurrency",
+        "value": "Freight Currency",
+        "subSection": "Invoice Frieght Details",
+        "primaryLevel": "invoice"
+    },
+    {
+        "key": "freightRatePercentage",
+        "value": "Freight Rate Percentage",
+        "subSection": "Invoice Frieght Details",
+        "primaryLevel": "invoice"
+    },
+    {
+        "key": "miscChargeAmount",
+        "value": "Misc Charge Amount",
+        "subSection": "Invoice Misc Details",
+        "primaryLevel": "invoice"
+    },
+    {
+        "key": "miscCurrency",
+        "value": "Misc Currency",
+        "subSection": "Invoice Misc Details",
+        "primaryLevel": "invoice"
+    },
+    {
+        "key": "miscChargeRate",
+        "value": "Misc Charge Rate",
+        "subSection": "Invoice Misc Details",
+        "primaryLevel": "invoice"
+    },
+    {
+        "key": "brokerageAndCommissionAmount",
+        "value": "Brokerage and Commission Amount",
+        "subSection": "Invoice Particulars",
+        "primaryLevel": "invoice"
+    },
+    {
+        "key": "brokerageAndCommissionRate",
+        "value": "Brokerage and Commission Rate",
+        "subSection": "Invoice Particulars",
+        "primaryLevel": "invoice"
+    },
+    {
+        "key": "costOfContainersAmount",
+        "value": "Cost of Containers Amount",
+        "subSection": "Invoice Particulars",
+        "primaryLevel": "invoice"
+    },
+    {
+        "key": "costOfContainersRate",
+        "value": "Cost of Containers Rate",
+        "subSection": "Invoice Particulars",
+        "primaryLevel": "invoice"
+    },
+    {
+        "key": "costOfPackingAmount",
+        "value": "Cost of Packing Amount",
+        "subSection": "Invoice Particulars",
+        "primaryLevel": "invoice"
+    },
+    {
+        "key": "costOfPackingRate",
+        "value": "Cost of Packing Rate",
+        "subSection": "Invoice Particulars",
+        "primaryLevel": "invoice"
+    },
+    {
+        "key": "handlingChargesAmount",
+        "value": "Handling Charges Amount",
+        "subSection": "Invoice Particulars",
+        "primaryLevel": "invoice"
+    },
+    {
+        "key": "handlingChargesRate",
+        "value": "Handling Charges Rate",
+        "subSection": "Invoice Particulars",
+        "primaryLevel": "invoice"
+    },
+    {
+        "key": "costOfGoodsAndServicesAmount",
+        "value": "Cost of Goods and Services Amount",
+        "subSection": "Invoice Particulars",
+        "primaryLevel": "invoice"
+    },
+    {
+        "key": "costOfGoodsAndServicesRate",
+        "value": "Cost of Goods and Services Rate",
+        "subSection": "Invoice Particulars",
+        "primaryLevel": "invoice"
+    },
+    {
+        "key": "documentationAmount",
+        "value": "Documentation Amount",
+        "subSection": "Invoice Particulars",
+        "primaryLevel": "invoice"
+    },
+    {
+        "key": "documentationRate",
+        "value": "Documentation Rate",
+        "subSection": "Invoice Particulars",
+        "primaryLevel": "invoice"
+    },
+    {
+        "key": "countryOfOriginCertificateAmount",
+        "value": "Country of Origin Certificate Amount",
+        "subSection": "Invoice Particulars",
+        "primaryLevel": "invoice"
+    },
+    {
+        "key": "countryOfOriginCertificateRate",
+        "value": "Country of Origin Certificate Rate",
+        "subSection": "Invoice Particulars",
+        "primaryLevel": "invoice"
+    },
+    {
+        "key": "royaltiesAndLicenceFeesAmount",
+        "value": "Royalties and Licence Fees Amount",
+        "subSection": "Invoice Particulars",
+        "primaryLevel": "invoice"
+    },
+    {
+        "key": "royaltiesAndLicenceFeesRate",
+        "value": "Royalties and Licence Fees Rate",
+        "subSection": "Invoice Particulars",
+        "primaryLevel": "invoice"
+    },
+    {
+        "key": "valueOfProceedsWhichAccrueAmount",
+        "value": "Value of Proceeds Which Accrue Amount",
+        "subSection": "Invoice Particulars",
+        "primaryLevel": "invoice"
+    },
+    {
+        "key": "valueOfProceedsWhichAccrueRate",
+        "value": "Value of Proceeds Which Accrue Rate",
+        "subSection": "Invoice Particulars",
+        "primaryLevel": "invoice"
+    },
+    {
+        "key": "costOfWarrantyServicesAmount",
+        "value": "Cost of Warranty Services Amount",
+        "subSection": "Invoice Particulars",
+        "primaryLevel": "invoice"
+    },
+    {
+        "key": "costOfWarrantyServicesRate",
+        "value": "Cost of Warranty Services Rate",
+        "subSection": "Invoice Particulars",
+        "primaryLevel": "invoice"
+    },
+    {
+        "key": "otherCostOrPaymentAmount",
+        "value": "Other Cost or Payment Amount",
+        "subSection": "Invoice Particulars",
+        "primaryLevel": "invoice"
+    },
+    {
+        "key": "otherCostOrPaymentRate",
+        "value": "Other Cost or Payment Rate",
+        "subSection": "Invoice Particulars",
+        "primaryLevel": "invoice"
+    },
+    {
+        "key": "otherChargesAndPaymentsAmount",
+        "value": "Other Charges and Payments Amount",
+        "subSection": "Invoice Particulars",
+        "primaryLevel": "invoice"
+    },
+    {
+        "key": "otherChargesAndPaymentsRate",
+        "value": "Other Charges and Payments Rate",
+        "subSection": "Invoice Particulars",
+        "primaryLevel": "invoice"
+    },
+    {
+        "key": "loadingChargesAmount",
+        "value": "Loading Charges Amount",
+        "subSection": "Invoice Particulars",
+        "primaryLevel": "invoice"
+    },
+    {
+        "key": "loadingChargesRate",
+        "value": "Loading Charges Rate",
+        "subSection": "Invoice Particulars",
+        "primaryLevel": "invoice"
+    },
+    {
+        "key": "unloadingChargesAmount",
+        "value": "Unloading Charges Amount",
+        "subSection": "Invoice Particulars",
+        "primaryLevel": "invoice"
+    },
+    {
+        "key": "unloadingChargesRate",
+        "value": "Unloading Charges Rate",
+        "subSection": "Invoice Particulars",
+        "primaryLevel": "invoice"
+    },
+    {
+        "key": "poNo",
+        "value": "PO No",
+        "subSection": "Invoice Particulars",
+        "primaryLevel": "invoice"
+    },
+    {
+        "key": "poDate",
+        "value": "PO Date",
+        "subSection": "Invoice Particulars",
+        "primaryLevel": "invoice"
+    },
+    {
+        "key": "contractNo",
+        "value": "Contract No",
+        "subSection": "Invoice Particulars",
+        "primaryLevel": "invoice"
+    },
+    {
+        "key": "contractDate",
+        "value": "Contract Date",
+        "subSection": "Invoice Particulars",
+        "primaryLevel": "invoice"
+    },
+    {
+        "key": "lcNo",
+        "value": "LC No",
+        "subSection": "Invoice Particulars",
+        "primaryLevel": "invoice"
+    },
+    {
+        "key": "lcDate",
+        "value": "LC Date",
+        "subSection": "Invoice Particulars",
+        "primaryLevel": "invoice"
+    },
+    {
+        "key": "whetherBuyerAndSellerAreRelated",
+        "value": "Whether Buyer and Seller Are Related",
+        "subSection": "Invoice Particulars",
+        "primaryLevel": "invoice"
+    },
+    {
+        "key": "svbReferenceNo",
+        "value": "SVB Reference No",
+        "subSection": "Invoice Svb Details",
+        "primaryLevel": "invoice"
+    },
+    {
+        "key": "svbReferenceDate",
+        "value": "SVB Reference Date",
+        "subSection": "Invoice Svb Details",
+        "primaryLevel": "invoice"
+    },
+    {
+        "key": "svbLoadAssessableValue",
+        "value": "SVB Load Assessable Value",
+        "subSection": "Invoice Svb Details",
+        "primaryLevel": "invoice"
+    },
+    {
+        "key": "svbLoadOnDuty",
+        "value": "SVB Load On Duty",
+        "subSection": "Invoice Svb Details",
+        "primaryLevel": "invoice"
+    },
+    {
+        "key": "svbFlag",
+        "value": "SVB Flag",
+        "subSection": "Invoice Svb Details",
+        "primaryLevel": "invoice"
+    },
+    {
+        "key": "customsHouseCode",
+        "value": "Customs House Code",
+        "subSection": "Invoice Particulars",
+        "primaryLevel": "invoice"
+    },
+    {
+        "key": "whetherLoadOnAssessableValue",
+        "value": "Whether Load On Assessable Value",
+        "subSection": "Invoice Particulars",
+        "primaryLevel": "invoice"
+    },
+    {
+        "key": "whetherLoadOnDuty",
+        "value": "Whether Load On Duty",
+        "subSection": "Invoice Particulars",
+        "primaryLevel": "invoice"
+    },
+    {
+        "key": "sellerName",
+        "value": "Seller Name",
+        "subSection": "Invoice Seller Details",
+        "primaryLevel": "invoice"
+    },
+    {
+        "key": "sellerId",
+        "value": "Seller ID",
+        "subSection": "Invoice Seller Details",
+        "primaryLevel": "invoice"
+    },
+    {
+        "key": "sellerAddress1",
+        "value": "Seller Address 1",
+        "subSection": "Invoice Seller Details",
+        "primaryLevel": "invoice"
+    },
+    {
+        "key": "sellerAddress2",
+        "value": "Seller Address 2",
+        "subSection": "Invoice Seller Details",
+        "primaryLevel": "invoice"
+    },
+    {
+        "key": "sellerAddress3",
+        "value": "Seller Address 3",
+        "subSection": "Invoice Seller Details",
+        "primaryLevel": "invoice"
+    },
+    {
+        "key": "sellerPin",
+        "value": "Seller Pin",
+        "subSection": "Invoice Seller Details",
+        "primaryLevel": "invoice"
+    },
+    {
+        "key": "sellerCountry",
+        "value": "Seller Country",
+        "subSection": "Invoice Seller Details",
+        "primaryLevel": "invoice"
+    },
+    {
+        "key": "brokerName",
+        "value": "Broker Name",
+        "subSection": "Invoice Broker Details",
+        "primaryLevel": "invoice"
+    },
+    {
+        "key": "brokerId",
+        "value": "Broker ID",
+        "subSection": "Invoice Broker Details",
+        "primaryLevel": "invoice"
+    },
+    {
+        "key": "brokerAddress1",
+        "value": "Broker Address 1",
+        "subSection": "Invoice Broker Details",
+        "primaryLevel": "invoice"
+    },
+    {
+        "key": "brokerAddress2",
+        "value": "Broker Address 2",
+        "subSection": "Invoice Broker Details",
+        "primaryLevel": "invoice"
+    },
+    {
+        "key": "brokerAddress3",
+        "value": "Broker Address 3",
+        "subSection": "Invoice Broker Details",
+        "primaryLevel": "invoice"
+    },
+    {
+        "key": "brokerCity",
+        "value": "Broker City",
+        "subSection": "Invoice Broker Details",
+        "primaryLevel": "invoice"
+    },
+    {
+        "key": "brokerState",
+        "value": "Broker State",
+        "subSection": "Invoice Broker Details",
+        "primaryLevel": "invoice"
+    },
+    {
+        "key": "brokerPin",
+        "value": "Broker Pin",
+        "subSection": "Invoice Broker Details",
+        "primaryLevel": "invoice"
+    },
+    {
+        "key": "brokerCountry",
+        "value": "Broker Country",
+        "subSection": "Invoice Broker Details",
+        "primaryLevel": "invoice"
+    },
+    {
+        "key": "thirdPartyName",
+        "value": "Third Party Name",
+        "subSection": "Inv ThirdParty Details",
+        "primaryLevel": "invoice"
+    },
+    {
+        "key": "thirdPartyId",
+        "value": "Third Party ID",
+        "subSection": "Inv ThirdParty Details",
+        "primaryLevel": "invoice"
+    },
+    {
+        "key": "thirdPartyAddress1",
+        "value": "Third Party Address 1",
+        "subSection": "Inv ThirdParty Details",
+        "primaryLevel": "invoice"
+    },
+    {
+        "key": "thirdPartyAddress2",
+        "value": "Third Party Address 2",
+        "subSection": "Inv ThirdParty Details",
+        "primaryLevel": "invoice"
+    },
+    {
+        "key": "thirdPartyCity",
+        "value": "Third Party City",
+        "subSection": "Inv ThirdParty Details",
+        "primaryLevel": "invoice"
+    },
+    {
+        "key": "thirdPartySubDivision",
+        "value": "Third Party Sub Division",
+        "subSection": "Inv ThirdParty Details",
+        "primaryLevel": "invoice"
+    },
+    {
+        "key": "thirdPartyPin",
+        "value": "Third Party Pin",
+        "subSection": "Inv ThirdParty Details",
+        "primaryLevel": "invoice"
+    },
+    {
+        "key": "thirdPartyCountry",
+        "value": "Third Party Country",
+        "subSection": "Inv ThirdParty Details",
+        "primaryLevel": "invoice"
+    },
+    {
+        "key": "aeoCode",
+        "value": "AEO Code",
+        "subSection": "Inv AEO Details",
+        "primaryLevel": "invoice"
+    },
+    {
+        "key": "aeoCountry",
+        "value": "AEO Country",
+        "subSection": "Inv AEO Details",
+        "primaryLevel": "invoice"
+    },
+    {
+        "key": "aeoRole",
+        "value": "AEO Role",
+        "subSection": "Inv AEO Details",
+        "primaryLevel": "invoice"
+    },
+    {
+        "key": "hssLoadAmount",
+        "value": "Hss Load Amount",
+        "subSection": "Invoice HSS Details",
+        "primaryLevel": "invoice"
+    },
+    {
+        "key": "hssLoadRate",
+        "value": "Hss Load Rate",
+        "subSection": "Invoice HSS Details",
+        "primaryLevel": "invoice"
+    },
+    {
+        "key": "loadingCharge",
+        "value": "Loading Charge",
+        "subSection": "Invoice HSS Details",
+        "primaryLevel": "invoice"
+    },
+    {
+        "key": "loadingCurrency",
+        "value": "Loading Currency",
+        "subSection": "Invoice HSS Details",
+        "primaryLevel": "invoice"
+    },
+    {
+        "key": "loadRate",
+        "value": "Load Rate",
+        "subSection": "Invoice HSS Details",
+        "primaryLevel": "invoice"
+    },
+    {
+        "key": "agencyCommissionAmount",
+        "value": "Agency Commission Amount",
+        "subSection": "Invoice Particulars",
+        "primaryLevel": "invoice"
+    },
+    {
+        "key": "agencyCommissionCurrency",
+        "value": "Agency Commission Currency",
+        "subSection": "Invoice Particulars",
+        "primaryLevel": "invoice"
+    },
+    {
+        "key": "agencyCommissionRate",
+        "value": "Agency Commission Rate",
+        "subSection": "Invoice Particulars",
+        "primaryLevel": "invoice"
+    },
+    {
+        "key": "natureOfDiscount",
+        "value": "Nature of Discount",
+        "subSection": "Inv Discount Details",
+        "primaryLevel": "invoice"
+    },
+    {
+        "key": "discountRate",
+        "value": "Discount Rate",
+        "subSection": "Inv Discount Details",
+        "primaryLevel": "invoice"
+    },
+    {
+        "key": "discountAmount",
+        "value": "Discount Amount",
+        "subSection": "Inv Discount Details",
+        "primaryLevel": "invoice"
+    },
+    {
+        "key": "salesConditionOne",
+        "value": "Sales Condition One",
+        "subSection": "Invoice Particulars",
+        "primaryLevel": "invoice"
+    },
+    {
+        "key": "salesConditionTwo",
+        "value": "Sales Condition Two",
+        "subSection": "Invoice Particulars",
+        "primaryLevel": "invoice"
+    },
+    {
+        "key": "salesConditionThree",
+        "value": "Sales Condition Three",
+        "subSection": "Invoice Particulars",
+        "primaryLevel": "invoice"
+    },
+    {
+        "key": "salesConditionFour",
+        "value": "Sales Condition Four",
+        "subSection": "Invoice Particulars",
+        "primaryLevel": "invoice"
+    },
+    {
+        "key": "salesConditionFive",
+        "value": "Sales Condition Five",
+        "subSection": "Invoice Particulars",
+        "primaryLevel": "invoice"
+    },
+    {
+        "key": "beGrossTotal",
+        "value": "Be Gross Total",
+        "subSection": "Invoice Particulars",
+        "primaryLevel": "invoice"
+    },
+    {
+        "key": "supplierIec",
+        "value": "Supplier IEC",
+        "subSection": "Invoice Particulars",
+        "primaryLevel": "invoice"
+    }
+]

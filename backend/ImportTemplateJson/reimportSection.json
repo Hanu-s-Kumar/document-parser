@@ -1,0 +1,68 @@
+[
+    {
+        "key": "reimportSbNo",
+        "value": "Reimport Sb No",
+        "subSection": "Reimport",
+        "primaryLevel": "lineItem"
+    },
+    {
+        "key": "reimportSbDate",
+        "value": "Reimport Sb Date",
+        "subSection": "Reimport",
+        "primaryLevel": "lineItem"
+    },
+    {
+        "key": "reimportPortofExport",
+        "value": "Reimport Port of Export",
+        "subSection": "Reimport",
+        "primaryLevel": "lineItem"
+    },
+    {
+        "key": "reimportInvNoInSb",
+        "value": "Reimport Inv Sr No In Sb",
+        "subSection": "Reimport",
+        "primaryLevel": "lineItem"
+    },
+    {
+        "key": "reimportItemNoInSb",
+        "value": "Reimport Item Sr No In Sb",
+        "subSection": "Reimport",
+        "primaryLevel": "lineItem"
+    },
+    {
+        "key": "reimportNtfnNo",
+        "value": "Reimport Ntfn No",
+        "subSection": "Reimport",
+        "primaryLevel": "lineItem"
+    },
+    {
+        "key": "reimportNtfnStNo",
+        "value": "Reimport Ntfn Sr No",
+        "subSection": "Reimport",
+        "primaryLevel": "lineItem"
+    },
+    {
+        "key": "reimportExportFreight",
+        "value": "Reimport Export Freight",
+        "subSection": "Reimport",
+        "primaryLevel": "lineItem"
+    },
+    {
+        "key": "reimportExportInsurance",
+        "value": "Reimport Export Insurance",
+        "subSection": "Reimport",
+        "primaryLevel": "lineItem"
+    },
+    {
+        "key": "reimportCustomsDuty",
+        "value": "Reimport Customs Duty",
+        "subSection": "Reimport",
+        "primaryLevel": "lineItem"
+    },
+    {
+        "key": "reimportExciseDuty",
+        "value": "Reimport Excise Duty",
+        "subSection": "Reimport",
+        "primaryLevel": "lineItem"
+    }
+]

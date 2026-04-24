@@ -1,0 +1,50 @@
+[
+    {
+        "key": "currencyCode",
+        "value": "Currency Code",
+        "subSection": "Exchange Rate",
+        "primaryLevel": "job"
+    },
+    {
+        "key": "unitInRs",
+        "value": "Unit In Rs",
+        "subSection": "Exchange Rate",
+        "primaryLevel": "job"
+    },
+    {
+        "key": "rate",
+        "value": "Rate",
+        "subSection": "Exchange Rate",
+        "primaryLevel": "job"
+    },
+    {
+        "key": "effectiveDate",
+        "value": "Effective Date",
+        "subSection": "Exchange Rate",
+        "primaryLevel": "job"
+    },
+    {
+        "key": "standardCurrency",
+        "value": "Standard Currency",
+        "subSection": "Exchange Rate",
+        "primaryLevel": "job"
+    },
+    {
+        "key": "bankName",
+        "value": "Bank Name",
+        "subSection": "Exchange Rate",
+        "primaryLevel": "job"
+    },
+    {
+        "key": "certificateDate",
+        "value": "Certificate Date",
+        "subSection": "Exchange Rate",
+        "primaryLevel": "job"
+    },
+    {
+        "key": "certificateNo",
+        "value": "Certificate Number",
+        "subSection": "Exchange Rate",
+        "primaryLevel": "job"
+    }
+]

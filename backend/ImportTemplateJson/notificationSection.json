@@ -1,0 +1,446 @@
+[
+    {
+        "key": "bcdNtfnApplRate",
+        "value": "BCD Notification Rate",
+        "subSection": "BCD",
+        "primaryLevel": "lineItem"
+    },
+    {
+        "key": "bcdNtfnApplAmount",
+        "value": "BCD Notification Specific Amount",
+        "subSection": "BCD",
+        "primaryLevel": "lineItem"
+    },
+    {
+        "key": "bcdNtfnCalcAmnt",
+        "value": "BCD Notification Calculated Amount",
+        "subSection": "BCD",
+        "primaryLevel": "lineItem"
+    },
+    {
+        "key": "bcdNtfnCalcUqc",
+        "value": "BCD Notification Specific UQC",
+        "subSection": "BCD",
+        "primaryLevel": "lineItem"
+    },
+    {
+        "key": "bcdNtfnFinalValue",
+        "value": "BCD Notification Amount",
+        "subSection": "BCD",
+        "primaryLevel": "lineItem"
+    },
+    {
+        "key": "bcdNtfnCalcFlg",
+        "value": "BCD Notification Flag",
+        "subSection": "BCD",
+        "primaryLevel": "lineItem"
+    },
+    {
+        "key": "acdNtfnApplRate",
+        "value": "Customs Additional Duty Notification Rate",
+        "subSection": "Customs Additional Duty",
+        "primaryLevel": "lineItem"
+    },
+    {
+        "key": "acdNtfnApplAmount",
+        "value": "Customs Additional Duty Notification Specific Amount",
+        "subSection": "Customs Additional Duty",
+        "primaryLevel": "lineItem"
+    },
+    {
+        "key": "acdNtfnCalcAmnt",
+        "value": "Customs Additional Duty Notification Calculated Amount",
+        "subSection": "Customs Additional Duty",
+        "primaryLevel": "lineItem"
+    },
+    {
+        "key": "acdNtfnCalcUqc",
+        "value": "Customs Additional Duty Notification Specific UQC",
+        "subSection": "Customs Additional Duty",
+        "primaryLevel": "lineItem"
+    },
+    {
+        "key": "acdNtfnFinalValue",
+        "value": "Customs Additional Duty Notification Amount",
+        "subSection": "Customs Additional Duty",
+        "primaryLevel": "lineItem"
+    },
+    {
+        "key": "acdNtfnCalcFlg",
+        "value": "Customs Additional Duty Notification Flag",
+        "subSection": "Customs Additional Duty",
+        "primaryLevel": "lineItem"
+    },
+    {
+        "key": "chCessNtfnApplRate",
+        "value": "Health Cess Notification Rate",
+        "subSection": "Health Cess Notification",
+        "primaryLevel": "lineItem"
+    },
+    {
+        "key": "chCessNtfnApplAmount",
+        "value": "Health Cess Notification Specific Amount",
+        "subSection": "Health Cess Notification",
+        "primaryLevel": "lineItem"
+    },
+    {
+        "key": "chCessNtfnCalcAmnt",
+        "value": "Health Cess Notification Calculated Amount",
+        "subSection": "Health Cess Notification",
+        "primaryLevel": "lineItem"
+    },
+    {
+        "key": "chCessNtfnCalcUqc",
+        "value": "Health Cess Notification Specific UQC",
+        "subSection": "Health Cess Notification",
+        "primaryLevel": "lineItem"
+    },
+    {
+        "key": "chCessNtfnFinalValue",
+        "value": "Health Cess Notification Amount",
+        "subSection": "Health Cess Notification",
+        "primaryLevel": "lineItem"
+    },
+    {
+        "key": "chCessNtfnCalcFlg",
+        "value": "Health Cess Notification Flag",
+        "subSection": "Health Cess Notification",
+        "primaryLevel": "lineItem"
+    },
+    {
+        "key": "caidcNtfnApplRate",
+        "value": "CAIDC Notification Rate",
+        "subSection": "CAIDC",
+        "primaryLevel": "lineItem"
+    },
+    {
+        "key": "caidcNtfnApplAmount",
+        "value": "CAIDC Notification Specific Amount",
+        "subSection": "CAIDC",
+        "primaryLevel": "lineItem"
+    },
+    {
+        "key": "caidcNtfnCalcAmnt",
+        "value": "CAIDC Notification Calculated Amount",
+        "subSection": "CAIDC",
+        "primaryLevel": "lineItem"
+    },
+    {
+        "key": "caidcNtfnCalcUqc",
+        "value": "CAIDC Notification Specific UQC",
+        "subSection": "CAIDC",
+        "primaryLevel": "lineItem"
+    },
+    {
+        "key": "caidcNtfnFinalValue",
+        "value": "CAIDC Notification Amount",
+        "subSection": "CAIDC",
+        "primaryLevel": "lineItem"
+    },
+    {
+        "key": "caidcNtfnCalcFlg",
+        "value": "CAIDC Notification Flag",
+        "subSection": "CAIDC",
+        "primaryLevel": "lineItem"
+    },
+    {
+        "key": "swsNtfnApplRate",
+        "value": "SWS Notification Rate",
+        "subSection": "SWS Notification",
+        "primaryLevel": "lineItem"
+    },
+    {
+        "key": "swsNtfnApplAmount",
+        "value": "SWS Notification Specific Amount",
+        "subSection": "SWS Notification",
+        "primaryLevel": "lineItem"
+    },
+    {
+        "key": "swsNtfnCalcAmnt",
+        "value": "SWS Notification Calculated Amount",
+        "subSection": "SWS Notification",
+        "primaryLevel": "lineItem"
+    },
+    {
+        "key": "swsNtfnCalcUqc",
+        "value": "SWS Notification UQC",
+        "subSection": "SWS Notification",
+        "primaryLevel": "lineItem"
+    },
+    {
+        "key": "swsNtfnFinalValue",
+        "value": "SWS Notification Amount",
+        "subSection": "SWS Notification",
+        "primaryLevel": "lineItem"
+    },
+    {
+        "key": "swsNtfnCalcFlg",
+        "value": "SWS Notification Flag",
+        "subSection": "SWS Notification",
+        "primaryLevel": "lineItem"
+    },
+    {
+        "key": "nccdNtfnApplRate",
+        "value": "NCCD Notification Rate",
+        "subSection": "NCCD",
+        "primaryLevel": "lineItem"
+    },
+    {
+        "key": "nccdNtfnApplAmount",
+        "value": "NCCD Notification Specific Amount",
+        "subSection": "NCCD",
+        "primaryLevel": "lineItem"
+    },
+    {
+        "key": "nccdNtfnCalcAmnt",
+        "value": "NCCD Notification Calculated Amount",
+        "subSection": "NCCD",
+        "primaryLevel": "lineItem"
+    },
+    {
+        "key": "nccdNtfnCalcUqc",
+        "value": "NCCD Notification Specific UQC",
+        "subSection": "NCCD",
+        "primaryLevel": "lineItem"
+    },
+    {
+        "key": "nccdNtfnFinalValue",
+        "value": "NCCD Notification Amount",
+        "subSection": "NCCD",
+        "primaryLevel": "lineItem"
+    },
+    {
+        "key": "nccdNtfnCalcFlg",
+        "value": "NCCD Notification Flag",
+        "subSection": "NCCD",
+        "primaryLevel": "lineItem"
+    },
+    {
+        "key": "cvdS9NtfnApplQty",
+        "value": "CVD Notification Quantity",
+        "subSection": "CVD",
+        "primaryLevel": "lineItem"
+    },
+    {
+        "key": "cvdS9NtfnCalCurrency",
+        "value": "CVD Notification Currency",
+        "subSection": "CVD",
+        "primaryLevel": "lineItem"
+    },
+    {
+        "key": "addNtfnApplRate",
+        "value": "ADD Notification Rate",
+        "subSection": "ADD",
+        "primaryLevel": "lineItem"
+    },
+    {
+        "key": "addNtfnApplAmount",
+        "value": "ADD Notification Specific Amount",
+        "subSection": "ADD",
+        "primaryLevel": "lineItem"
+    },
+    {
+        "key": "addNtfnCalcAmnt",
+        "value": "ADD Notification Calculated Amount",
+        "subSection": "ADD",
+        "primaryLevel": "lineItem"
+    },
+    {
+        "key": "addNtfnCalcUqc",
+        "value": "ADD Notification Specific UQC",
+        "subSection": "ADD",
+        "primaryLevel": "lineItem"
+    },
+    {
+        "key": "addNtfnFinalValue",
+        "value": "ADD Notification Amount",
+        "subSection": "ADD",
+        "primaryLevel": "lineItem"
+    },
+    {
+        "key": "addNtfnCalcFlg",
+        "value": "ADD Notification Flag",
+        "subSection": "ADD",
+        "primaryLevel": "lineItem"
+    },
+    {
+        "key": "cvdNtfnApplRate",
+        "value": "Addl Duty(Excise) Notification Rate",
+        "subSection": "Addl Duty(Excise)",
+        "primaryLevel": "lineItem"
+    },
+    {
+        "key": "cvdNtfnApplAmount",
+        "value": "Addl Duty(Excise) Notification Specific Amount",
+        "subSection": "Addl Duty(Excise)",
+        "primaryLevel": "lineItem"
+    },
+    {
+        "key": "cvdNtfnCalcAmnt",
+        "value": "Addl Duty(Excise) Notification Calculated Amount",
+        "subSection": "Addl Duty(Excise)",
+        "primaryLevel": "lineItem"
+    },
+    {
+        "key": "cvdNtfnCalcUqc",
+        "value": "Addl Duty(Excise) Notification Specific UQC",
+        "subSection": "Addl Duty(Excise)",
+        "primaryLevel": "lineItem"
+    },
+    {
+        "key": "cvdNtfnFinalValue",
+        "value": "Addl Duty(Excise) Notification Amount",
+        "subSection": "Addl Duty(Excise)",
+        "primaryLevel": "lineItem"
+    },
+    {
+        "key": "cvdNtfnCalcFlg",
+        "value": "Addl Duty(Excise) Notification Flag",
+        "subSection": "Addl Duty(Excise)",
+        "primaryLevel": "lineItem"
+    },
+    {
+        "key": "ad1NtfnApplRate",
+        "value": "Addl Duty of Excise (GSI) Notification Rate",
+        "subSection": "Addl Duty of Excise (GSI)",
+        "primaryLevel": "lineItem"
+    },
+    {
+        "key": "ad1NtfnApplAmount",
+        "value": "Addl Duty of Excise (GSI) Notification Specific Amount",
+        "subSection": "Addl Duty of Excise (GSI)",
+        "primaryLevel": "lineItem"
+    },
+    {
+        "key": "ad1NtfnCalcAmnt",
+        "value": "Addl Duty of Excise (GSI) Notification Calculated Amount",
+        "subSection": "Addl Duty of Excise (GSI)",
+        "primaryLevel": "lineItem"
+    },
+    {
+        "key": "ad1NtfnCalcUqc",
+        "value": "Addl Duty of Excise (GSI) Notification Specific UQC",
+        "subSection": "Addl Duty of Excise (GSI)",
+        "primaryLevel": "lineItem"
+    },
+    {
+        "key": "ad1NtfnFinalValue",
+        "value": "Addl Duty of Excise (GSI) Notification Amount",
+        "subSection": "Addl Duty of Excise (GSI)",
+        "primaryLevel": "lineItem"
+    },
+    {
+        "key": "ad1NtfnCalcFlg",
+        "value": "Addl Duty of Excise (GSI) Notification Flag",
+        "subSection": "Addl Duty of Excise (GSI)",
+        "primaryLevel": "lineItem"
+    },
+    {
+        "key": "healthCessNtfnApplRate",
+        "value": "Excise Health Cess Notification Rate",
+        "subSection": "Excise Health Cess",
+        "primaryLevel": "lineItem"
+    },
+    {
+        "key": "healthCessNtfnApplAmount",
+        "value": "Excise Health Cess Notification Specific Amount",
+        "subSection": "Excise Health Cess",
+        "primaryLevel": "lineItem"
+    },
+    {
+        "key": "healthCessNtfnCalcUqc",
+        "value": "Excise Health Cess Notification Specific UQC",
+        "subSection": "Excise Health Cess",
+        "primaryLevel": "lineItem"
+    },
+    {
+        "key": "healthCessNtfnCalcAmnt",
+        "value": "Excise Health Cess Notification Calculated Amount",
+        "subSection": "Excise Health Cess",
+        "primaryLevel": "lineItem"
+    },
+    {
+        "key": "healthCessNtfnFinalValue",
+        "value": "Excise Health Cess Notification Amount",
+        "subSection": "Excise Health Cess",
+        "primaryLevel": "lineItem"
+    },
+    {
+        "key": "healthCessNtfnCalcFlg",
+        "value": "Excise Health Cess Notification Flag",
+        "subSection": "Excise Health Cess",
+        "primaryLevel": "lineItem"
+    },
+    {
+        "key": "cessNtfnApplRate",
+        "value": "Excise Cess Notification Rate",
+        "subSection": "Excise Cess",
+        "primaryLevel": "lineItem"
+    },
+    {
+        "key": "cessNtfnApplAmount",
+        "value": "Excise Cess Notification Specific Amount",
+        "subSection": "Excise Cess",
+        "primaryLevel": "lineItem"
+    },
+    {
+        "key": "cessNtfnCalcAmnt",
+        "value": "Excise Cess Notification Calculated Amount",
+        "subSection": "Excise Cess",
+        "primaryLevel": "lineItem"
+    },
+    {
+        "key": "cessNtfnFinalValue",
+        "value": "Excise Cess Notification Amount",
+        "subSection": "Excise Cess",
+        "primaryLevel": "lineItem"
+    },
+    {
+        "key": "cessNtfnCalcUqc",
+        "value": "Excise Cess Notification Specific UQC",
+        "subSection": "Excise Cess",
+        "primaryLevel": "lineItem"
+    },
+    {
+        "key": "cessNtfnCalcFlg",
+        "value": "Excise Cess Notification Flag",
+        "subSection": "Excise Cess",
+        "primaryLevel": "lineItem"
+    },
+    {
+        "key": "eaidcNtfnApplRate",
+        "value": "Excise Agri Infra Cess Notification Rate",
+        "subSection": "Excise Agri infra Cess",
+        "primaryLevel": "lineItem"
+    },
+    {
+        "key": "eaidcNtfnApplAmount",
+        "value": "Excise Agri Infra Cess Notification Specific Amount",
+        "subSection": "Excise Agri infra Cess",
+        "primaryLevel": "lineItem"
+    },
+    {
+        "key": "eaidcNtfnCalcAmnt",
+        "value": "Excise Agri Infra Cess Notification Calculated Amount",
+        "subSection": "Excise Agri infra Cess",
+        "primaryLevel": "lineItem"
+    },
+    {
+        "key": "eaidcNtfnFinalValue",
+        "value": "Excise Agri Infra Cess Notification Amount",
+        "subSection": "Excise Agri infra Cess",
+        "primaryLevel": "lineItem"
+    },
+    {
+        "key": "eaidcNtfnCalcUqc",
+        "value": "Excise Agri Infra Cess Notification Specific UQC",
+        "subSection": "Excise Agri infra Cess",
+        "primaryLevel": "lineItem"
+    },
+    {
+        "key": "eaidcNtfnCalcFlg",
+        "value": "Excise Agri Infra Cess Notification Flag",
+        "subSection": "Excise Agri infra Cess",
+        "primaryLevel": "lineItem"
+    }
+]

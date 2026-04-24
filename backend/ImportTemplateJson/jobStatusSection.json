@@ -1,0 +1,122 @@
+[
+    {
+        "key": "statusType",
+        "value": "Status Type",
+        "subSection": "Job Status",
+        "primaryLevel": "job"
+    },
+    {
+        "key": "statusCapturedBy",
+        "value": "Captured By",
+        "subSection": "Job Status",
+        "primaryLevel": "job"
+    },
+    {
+        "key": "statusCapturedOn",
+        "value": "Received Date",
+        "subSection": "Job Status",
+        "primaryLevel": "job"
+    },
+    {
+        "key": "statusCapturedTime",
+        "value": "Received Time",
+        "subSection": "Job Status",
+        "primaryLevel": "job"
+    },
+    {
+        "key": "statusRemarks",
+        "value": "Status Remarks",
+        "subSection": "Job Status",
+        "primaryLevel": "job"
+    },
+    {
+        "key": "beSbNo",
+        "value": "BE/SB No",
+        "subSection": "Job Status",
+        "primaryLevel": "job"
+    },
+    {
+        "key": "beSbDate",
+        "value": "BE/SB Date",
+        "subSection": "Job Status",
+        "primaryLevel": "job"
+    },
+    {
+        "key": "errorCodes",
+        "value": "Error Code",
+        "subSection": "Job Status",
+        "primaryLevel": "job"
+    },
+    {
+        "key": "errorReasons",
+        "value": "Error Description",
+        "subSection": "Job Status",
+        "primaryLevel": "job"
+    },
+    {
+        "key": "tableSegmentNo",
+        "value": "Error in the Table",
+        "subSection": "Job Status",
+        "primaryLevel": "job"
+    },
+    {
+        "key": "amendmentType",
+        "value": "Amendment Type",
+        "subSection": "Job Status",
+        "primaryLevel": "job"
+    },
+    {
+        "key": "reasonsForAmendment",
+        "value": "Reason for Amendment",
+        "subSection": "Job Status",
+        "primaryLevel": "job"
+    },
+    {
+        "key": "amendmentRequestLetterNo",
+        "value": "Amendment Request Letter No",
+        "subSection": "Job Status",
+        "primaryLevel": "job"
+    },
+    {
+        "key": "amendmentRequestDate",
+        "value": "Amendment Request Date",
+        "subSection": "Job Status",
+        "primaryLevel": "job"
+    },
+    {
+        "key": "queryText",
+        "value": "Query Raised Message",
+        "subSection": "Job Status",
+        "primaryLevel": "job"
+    },
+    {
+        "key": "queryNo",
+        "value": "Query Raised No",
+        "subSection": "Job Status",
+        "primaryLevel": "job"
+    },
+    {
+        "key": "queryDate",
+        "value": "Query Raised Date",
+        "subSection": "Job Status",
+        "primaryLevel": "job"
+    },
+    {
+        "key": "queryReplyEntered",
+        "value": "Query Reply Message",
+        "subSection": "Job Status",
+        "primaryLevel": "job"
+    },
+    {
+        "key": "queryReplyNo",
+        "value": "Query Reply No",
+        "subSection": "Job Status",
+        "primaryLevel": "job"
+    },
+    {
+        "key": "queryReplySubmissionDate",
+        "value": "Query Reply Date",
+        "subSection": "Job Status",
+        "primaryLevel": "job"
+    }
+]

@@ -1,0 +1,158 @@
+[
+    {
+        "key": "documentType",
+        "value": "Document Type",
+        "subSection": "Supporting Documents",
+        "primaryLevel": "common table"
+    },
+    {
+        "key": "documentInfo",
+        "value": "Document Information",
+        "subSection": "Supporting Documents",
+        "primaryLevel": "common table"
+    },
+    {
+        "key": "irnNo",
+        "value": "IRN No",
+        "subSection": "Supporting Documents",
+        "primaryLevel": "common table"
+    },
+    {
+        "key": "drnNo",
+        "value": "DRN No",
+        "subSection": "Supporting Documents",
+        "primaryLevel": "common table"
+    },
+    {
+        "key": "issuePlace",
+        "value": "Issue Place",
+        "subSection": "Supporting Documents",
+        "primaryLevel": "common table"
+    },
+    {
+        "key": "issueDate",
+        "value": "Issue Date",
+        "subSection": "Supporting Documents",
+        "primaryLevel": "common table"
+    },
+    {
+        "key": "expiryDate",
+        "value": "Expiry Date",
+        "subSection": "Supporting Documents",
+        "primaryLevel": "common table"
+    },
+    {
+        "key": "issuingPartyCode",
+        "value": "Issuing Party Code",
+        "subSection": "Supporting Documents",
+        "primaryLevel": "common table"
+    },
+    {
+        "key": "issuingPartyName",
+        "value": "Issuing Party Name",
+        "subSection": "Supporting Documents",
+        "primaryLevel": "common table"
+    },
+    {
+        "key": "issuingPartyBranchSlNo",
+        "value": "Issuing Party Br Sl No",
+        "subSection": "Supporting Documents",
+        "primaryLevel": "common table"
+    },
+    {
+        "key": "issuingPartyID",
+        "value": "Issuing Party ID",
+        "subSection": "Supporting Documents",
+        "primaryLevel": "common table"
+    },
+    {
+        "key": "issuingPartyAddress1",
+        "value": "Issuing Party Address 1",
+        "subSection": "Supporting Documents",
+        "primaryLevel": "common table"
+    },
+    {
+        "key": "issuingPartyAddress2",
+        "value": "Issuing Party Address 2",
+        "subSection": "Supporting Documents",
+        "primaryLevel": "common table"
+    },
+    {
+        "key": "issuingPartyCity",
+        "value": "Issuing Party City",
+        "subSection": "Supporting Documents",
+        "primaryLevel": "common table"
+    },
+    {
+        "key": "issuingPartyPin",
+        "value": "Issuing Party Pin",
+        "subSection": "Supporting Documents",
+        "primaryLevel": "common table"
+    },
+    {
+        "key": "beneficiaryPartyCode",
+        "value": "Beneficiary Party Code",
+        "subSection": "Supporting Documents",
+        "primaryLevel": "common table"
+    },
+    {
+        "key": "beneficiaryPartyName",
+        "value": "Beneficiary Party Name",
+        "subSection": "Supporting Documents",
+        "primaryLevel": "common table"
+    },
+    {
+        "key": "beneficiaryPartyBranchSlNo",
+        "value": "Beneficiary Party Br S No",
+        "subSection": "Supporting Documents",
+        "primaryLevel": "common table"
+    },
+    {
+        "key": "beneficiaryPartyID",
+        "value": "Beneficiary Party ID",
+        "subSection": "Supporting Documents",
+        "primaryLevel": "common table"
+    },
+    {
+        "key": "beneficiaryPartyAddress1",
+        "value": "Beneficiary Party Address 1",
+        "subSection": "Supporting Documents",
+        "primaryLevel": "common table"
+    },
+    {
+        "key": "beneficiaryPartyAddress2",
+        "value": "Beneficiary Party Address 2",
+        "subSection": "Supporting Documents",
+        "primaryLevel": "common table"
+    },
+    {
+        "key": "beneficiaryPartyCity",
+        "value": "Beneficiary Party City",
+        "subSection": "Supporting Documents",
+        "primaryLevel": "common table"
+    },
+    {
+        "key": "beneficiaryPartyPin",
+        "value": "Beneficiary Party Pin",
+        "subSection": "Supporting Documents",
+        "primaryLevel": "common table"
+    },
+    {
+        "key": "submittedBy",
+        "value": "Submitted By",
+        "subSection": "Supporting Documents",
+        "primaryLevel": "common table"
+    },
+    {
+        "key": "icegateId",
+        "value": "Icegate ID",
+        "subSection": "Supporting Documents",
+        "primaryLevel": "common table"
+    },
+    {
+        "key": "fileType",
+        "value": "File Type",
+        "subSection": "Supporting Documents",
+        "primaryLevel": "common table"
+    }
+]

@@ -1,0 +1,8 @@
+node_modules
+cdk/node_modules
+coverage.html
+build
+.env*
+.dccache
+yarn-error.log
+package-lock.json

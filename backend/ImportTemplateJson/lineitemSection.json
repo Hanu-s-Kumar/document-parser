@@ -1,0 +1,548 @@
+[
+    {
+        "key": "itemSlNo",
+        "value": "Item Sr. No.",
+        "subSection": "Line Items",
+        "primaryLevel": "lineItem"
+    },
+    {
+        "key": "wareHouseItemSlNo",
+        "value": "Warehouse Item Sr. No.",
+        "subSection": "Line Items",
+        "primaryLevel": "lineItem"
+    },
+    {
+        "key": "partCode",
+        "value": "Part Code",
+        "subSection": "Line Items",
+        "primaryLevel": "lineItem"
+    },
+    {
+        "key": "description",
+        "value": "Description",
+        "subSection": "Line Items",
+        "primaryLevel": "lineItem"
+    },
+    {
+        "key": "concatDescription",
+        "value": "Concatenated Description",
+        "subSection": "Line Items",
+        "primaryLevel": "lineItem"
+    },
+    {
+        "key": "hsn",
+        "value": "HSN",
+        "subSection": "Line Items",
+        "primaryLevel": "lineItem"
+    },
+    {
+        "key": "foc",
+        "value": "FOC",
+        "subSection": "Line Items",
+        "primaryLevel": "lineItem"
+    },
+    {
+        "key": "qty",
+        "value": "Quantity",
+        "subSection": "Line Items",
+        "primaryLevel": "lineItem"
+    },
+    {
+        "key": "uom",
+        "value": "Unit of Measure",
+        "subSection": "Line Items",
+        "primaryLevel": "lineItem"
+    },
+    {
+        "key": "cusQty",
+        "value": "Customer Quantity",
+        "subSection": "Line Items",
+        "primaryLevel": "lineItem"
+    },
+    {
+        "key": "cusUom",
+        "value": "Customer Unit of Measure",
+        "subSection": "Line Items",
+        "primaryLevel": "lineItem"
+    },
+    {
+        "key": "unitPrice",
+        "value": "Unit Price",
+        "subSection": "Line Items",
+        "primaryLevel": "lineItem"
+    },
+    {
+        "key": "amount",
+        "value": "Amount",
+        "subSection": "Line Items",
+        "primaryLevel": "lineItem"
+    },
+    {
+        "key": "itemInsuranceInr",
+        "value": "Item Insurance in INR",
+        "subSection": "Line Items",
+        "primaryLevel": "lineItem"
+    },
+    {
+        "key": "itemInsuranceCurrency",
+        "value": "Item Insurance Currency",
+        "subSection": "Line Items",
+        "primaryLevel": "lineItem"
+    },
+    {
+        "key": "itemFreightInr",
+        "value": "Item Freight in INR",
+        "subSection": "Line Items",
+        "primaryLevel": "lineItem"
+    },
+    {
+        "key": "itemfreightCurrency",
+        "value": "Item Freight Currency",
+        "subSection": "Line Items",
+        "primaryLevel": "lineItem"
+    },
+    {
+        "key": "itemMiscInr",
+        "value": "Item Miscellaneous in INR",
+        "subSection": "Line Items",
+        "primaryLevel": "lineItem"
+    },
+    {
+        "key": "itemMiscCurrency",
+        "value": "Item Miscellaneous Currency",
+        "subSection": "Line Items",
+        "primaryLevel": "lineItem"
+    },
+    {
+        "key": "itemLoadingInr",
+        "value": "Item Loading in INR",
+        "subSection": "Line Items",
+        "primaryLevel": "lineItem"
+    },
+    {
+        "key": "itemLoadingCurrency",
+        "value": "Item Loading Currency",
+        "subSection": "Line Items",
+        "primaryLevel": "lineItem"
+    },
+    {
+        "key": "specificQty1",
+        "value": "Specific Quantity 1",
+        "subSection": "Line Items",
+        "primaryLevel": "lineItem"
+    },
+    {
+        "key": "specificQty2",
+        "value": "Specific Quantity 2",
+        "subSection": "Line Items",
+        "primaryLevel": "lineItem"
+    },
+    {
+        "key": "uom1",
+        "value": "Unit of Measure 1",
+        "subSection": "Line Items",
+        "primaryLevel": "lineItem"
+    },
+    {
+        "key": "uom2",
+        "value": "Unit of Measure 2",
+        "subSection": "Line Items",
+        "primaryLevel": "lineItem"
+    },
+    {
+        "key": "generalDescription",
+        "value": "General Description",
+        "subSection": "Line Items",
+        "primaryLevel": "lineItem"
+    },
+    {
+        "key": "isSameAsSupplier",
+        "value": "Is Same as Supplier",
+        "subSection": "Manufacturer",
+        "primaryLevel": "lineItem"
+    },
+    {
+        "key": "manufacturerName",
+        "value": "Manufacturer Name",
+        "subSection": "Manufacturer",
+        "primaryLevel": "lineItem"
+    },
+    {
+        "key": "manufacturerType",
+        "value": "Manufacturer Type",
+        "subSection": "Manufacturer",
+        "primaryLevel": "lineItem"
+    },
+    {
+        "key": "manufacturerCode",
+        "value": "Manufacturer Code",
+        "subSection": "Manufacturer",
+        "primaryLevel": "lineItem"
+    },
+    {
+        "key": "manufacturerAddress1",
+        "value": "Manufacturer Address 1",
+        "subSection": "Manufacturer",
+        "primaryLevel": "lineItem"
+    },
+    {
+        "key": "manufacturerAddress2",
+        "value": "Manufacturer Address 2",
+        "subSection": "Manufacturer",
+        "primaryLevel": "lineItem"
+    },
+    {
+        "key": "manufacturerCity",
+        "value": "Manufacturer City",
+        "subSection": "Manufacturer",
+        "primaryLevel": "lineItem"
+    },
+    {
+        "key": "manufacturerSubDivision",
+        "value": "Manufacturer Sub-Division",
+        "subSection": "Manufacturer",
+        "primaryLevel": "lineItem"
+    },
+    {
+        "key": "manufacturerPin",
+        "value": "Manufacturer Pin",
+        "subSection": "Manufacturer",
+        "primaryLevel": "lineItem"
+    },
+    {
+        "key": "manufacturerCountry",
+        "value": "Manufacturer Country",
+        "subSection": "Manufacturer",
+        "primaryLevel": "lineItem"
+    },
+    {
+        "key": "model",
+        "value": "Model",
+        "subSection": "Line Items",
+        "primaryLevel": "lineItem"
+    },
+    {
+        "key": "endUse",
+        "value": "End Use",
+        "subSection": "Line Items",
+        "primaryLevel": "lineItem"
+    },
+    {
+        "key": "batchNo",
+        "value": "Batch No",
+        "subSection": "Line Items",
+        "primaryLevel": "lineItem"
+    },
+    {
+        "key": "brand",
+        "value": "Brand",
+        "subSection": "Line Items",
+        "primaryLevel": "lineItem"
+    },
+    {
+        "key": "countryOfOrigin",
+        "value": "Country of Origin",
+        "subSection": "Country Of Origin",
+        "primaryLevel": "lineItem"
+    },
+    {
+        "key": "sourceCountry",
+        "value": "Source Country",
+        "subSection": "Country Of Origin",
+        "primaryLevel": "lineItem"
+    },
+    {
+        "key": "transitCountry",
+        "value": "Transit Country",
+        "subSection": "Country Of Origin",
+        "primaryLevel": "lineItem"
+    },
+    {
+        "key": "ceth",
+        "value": "CETH",
+        "subSection": "Line Items Duty",
+        "primaryLevel": "lineItem"
+    },
+    {
+        "key": "applyCustomsNtfn",
+        "value": "Apply Customs Notification",
+        "subSection": "Line Items Duty",
+        "primaryLevel": "lineItem"
+    },
+    {
+        "key": "preferentialOrStandard",
+        "value": "Preferential or Standard",
+        "subSection": "Line Items Duty",
+        "primaryLevel": "lineItem"
+    },
+    {
+        "key": "schemeCode",
+        "value": "Scheme Code",
+        "subSection": "Line Items Duty",
+        "primaryLevel": "lineItem"
+    },
+    {
+        "key": "policyPara",
+        "value": "Policy Paragraph",
+        "subSection": "Line Items Duty",
+        "primaryLevel": "lineItem"
+    },
+    {
+        "key": "policyYear",
+        "value": "Policy Year",
+        "subSection": "Line Items Duty",
+        "primaryLevel": "lineItem"
+    },
+    {
+        "key": "accessoriesForTheItem",
+        "value": "Accessories for the Item",
+        "subSection": "Line Items Duty",
+        "primaryLevel": "lineItem"
+    },
+    {
+        "key": "accessoryStatus",
+        "value": "Accessory Status",
+        "subSection": "Line Items Duty",
+        "primaryLevel": "lineItem"
+    },
+    {
+        "key": "whetherBuyerAndSellerAreRelated",
+        "value": "Whether Buyer and Seller are Related",
+        "subSection": "Line Items",
+        "primaryLevel": "lineItem"
+    },
+    {
+        "key": "whetherReimport",
+        "value": "Whether Reimport",
+        "subSection": "Line Items",
+        "primaryLevel": "lineItem"
+    },
+    {
+        "key": "whetherSection65",
+        "value": "Whether Section 65",
+        "subSection": "Line Items",
+        "primaryLevel": "lineItem"
+    },
+    {
+        "key": "svbRefNo",
+        "value": "SVB Reference Number",
+        "subSection": "Line Items Svb",
+        "primaryLevel": "lineItem"
+    },
+    {
+        "key": "svbRefDate",
+        "value": "SVB Reference Date",
+        "subSection": "Line Items Svb",
+        "primaryLevel": "lineItem"
+    },
+    {
+        "key": "svbLoadAssessableValue",
+        "value": "SVB Load Assessable Value",
+        "subSection": "Line Items Svb",
+        "primaryLevel": "lineItem"
+    },
+    {
+        "key": "svbLoadOnDuty",
+        "value": "SVB Load on Duty",
+        "subSection": "Line Items Svb",
+        "primaryLevel": "lineItem"
+    },
+    {
+        "key": "svbFlag",
+        "value": "SVB Flag",
+        "subSection": "Line Items Svb",
+        "primaryLevel": "lineItem"
+    },
+    {
+        "key": "svbCustomsHouseCode",
+        "value": "SVB Customs House Code",
+        "subSection": "Line Items Svb",
+        "primaryLevel": "lineItem"
+    },
+    {
+        "key": "whetherLoadOnAssessableValue",
+        "value": "Whether Load on Assessable Value",
+        "subSection": "Line Items Svb",
+        "primaryLevel": "lineItem"
+    },
+    {
+        "key": "whetherLoadOnDuty",
+        "value": "Whether Load on Duty",
+        "subSection": "Line Items Svb",
+        "primaryLevel": "lineItem"
+    },
+    {
+        "key": "reimportPrevBoeNo",
+        "value": "Previous BOE Number",
+        "subSection": "Line Items",
+        "primaryLevel": "lineItem"
+    },
+    {
+        "key": "reimportPrevBoeDate",
+        "value": "Previous BOE Date",
+        "subSection": "Line Items",
+        "primaryLevel": "lineItem"
+    },
+    {
+        "key": "reimportPrevUnitPrice",
+        "value": "Previous Unit Price",
+        "subSection": "Line Items",
+        "primaryLevel": "lineItem"
+    },
+    {
+        "key": "reimportPrevCurrencyCode",
+        "value": "Previous Currency Code",
+        "subSection": "Line Items",
+        "primaryLevel": "lineItem"
+    },
+    {
+        "key": "reimportPrevCustomSite",
+        "value": "Previous Custom Site",
+        "subSection": "Line Items",
+        "primaryLevel": "lineItem"
+    },
+    {
+        "key": "rateApplicability",
+        "value": "Rate applicability",
+        "subSection": "Line Items Rsp",
+        "primaryLevel": "lineItem"
+    },
+    {
+        "key": "rspItemSlNo",
+        "value": "Item Sr No in RSP",
+        "subSection": "Line Items Rsp",
+        "primaryLevel": "lineItem"
+    },
+    {
+        "key": "rspInRs",
+        "value": "RSP in INR/UNIT",
+        "subSection": "Line Items Rsp",
+        "primaryLevel": "lineItem"
+    },
+    {
+        "key": "rspQuantity",
+        "value": "RSP Quantity",
+        "subSection": "Line Items Rsp",
+        "primaryLevel": "lineItem"
+    },
+    {
+        "key": "rspDescription",
+        "value": "RSP Description",
+        "subSection": "Line Items Rsp",
+        "primaryLevel": "lineItem"
+    },
+    {
+        "key": "rspNtfnNo",
+        "value": "RSP Notification Number",
+        "subSection": "Line Items Rsp",
+        "primaryLevel": "lineItem"
+    },
+    {
+        "key": "rspNtfnSrNo",
+        "value": "RSP Notification Sr No",
+        "subSection": "Line Items Rsp",
+        "primaryLevel": "lineItem"
+    },
+    {
+        "key": "rspTotalSaleAmount",
+        "value": "RSP Total Sale Amount",
+        "subSection": "Line Items Rsp",
+        "primaryLevel": "lineItem"
+    },
+    {
+        "key": "cooNo",
+        "value": "COO Number",
+        "subSection": "Line Items Fta",
+        "primaryLevel": "lineItem"
+    },
+    {
+        "key": "dateOfIssue",
+        "value": "Date of Issue",
+        "subSection": "Line Items Fta",
+        "primaryLevel": "lineItem"
+    },
+    {
+        "key": "countryOfIssue",
+        "value": "Country of Issue",
+        "subSection": "Line Items Fta",
+        "primaryLevel": "lineItem"
+    },
+    {
+        "key": "originCriteria",
+        "value": "Origin Criteria",
+        "subSection": "Line Items Fta",
+        "primaryLevel": "lineItem"
+    },
+    {
+        "key": "ifOthersSpecify",
+        "value": "If Others Specify",
+        "subSection": "Line Items Fta",
+        "primaryLevel": "lineItem"
+    },
+    {
+        "key": "tariffShift",
+        "value": "Tariff Shift",
+        "subSection": "Line Items Fta",
+        "primaryLevel": "lineItem"
+    },
+    {
+        "key": "accumulationOrCumulation",
+        "value": "Accumulation or Cumulation",
+        "subSection": "Line Items Fta",
+        "primaryLevel": "lineItem"
+    },
+    {
+        "key": "retroActiveIssuance",
+        "value": "Retro Active Issuance",
+        "subSection": "Line Items Fta",
+        "primaryLevel": "lineItem"
+    },
+    {
+        "key": "directConsignment",
+        "value": "Direct Consignment",
+        "subSection": "Line Items Fta",
+        "primaryLevel": "lineItem"
+    },
+    {
+        "key": "itemSrNoInCertificate",
+        "value": "Item Sr No in Certificate",
+        "subSection": "Line Items Fta",
+        "primaryLevel": "lineItem"
+    },
+    {
+        "key": "totalDuty",
+        "value": "Total Duty",
+        "subSection": "Line Items Duty",
+        "primaryLevel": "lineItem"
+    },
+    {
+        "key": "totalDebitDuty",
+        "value": "Total Debit Duty",
+        "subSection": "Line Items Duty",
+        "primaryLevel": "lineItem"
+    },
+    {
+        "key": "totalDebitValue",
+        "value": "Total Debit Value",
+        "subSection": "Line Items Duty",
+        "primaryLevel": "lineItem"
+    },
+    {
+        "key": "totalDebitQty",
+        "value": "Total Debit Qty",
+        "subSection": "Line Items Duty",
+        "primaryLevel": "lineItem"
+    },
+    {
+        "key": "totalDebitUom",
+        "value": "Total Debit Uom",
+        "subSection": "Line Items Duty",
+        "primaryLevel": "lineItem"
+    },
+    {
+        "key": "lineitemAssessableValue",
+        "value": "Line Item Assessable Value",
+        "subSection": "Line Items Duty",
+        "primaryLevel": "lineItem"
+    }
+]

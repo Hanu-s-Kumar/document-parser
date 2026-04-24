@@ -1,0 +1,14 @@
+{
+  "name": "document-parsing-monorepo",
+  "private": true,
+  "workspaces": [
+    "backend",
+    "frontend"
+  ],
+  "scripts": {
+    "install:all": "npm install",
+    "start:backend": "npm --workspace backend start",
+    "start:frontend": "npm --workspace frontend run dev",
+    "dev": "npm run start:backend"
+  }
+}

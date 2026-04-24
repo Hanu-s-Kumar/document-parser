@@ -1,0 +1,398 @@
+[
+    {
+        "key": "bcdStdApplRate",
+        "value": "BCD HSN Rate",
+        "subSection": "BCD",
+        "primaryLevel": "lineItem"
+    },
+    {
+        "key": "bcdStdApplAmount",
+        "value": "BCD HSN Specific Amount",
+        "subSection": "BCD",
+        "primaryLevel": "lineItem"
+    },
+    {
+        "key": "bcdStdCalcAmnt",
+        "value": "BCD HSN Calculated Amount",
+        "subSection": "BCD",
+        "primaryLevel": "lineItem"
+    },
+    {
+        "key": "bcdStdCalcUqc",
+        "value": "BCD HSN Specific UQC",
+        "subSection": "BCD",
+        "primaryLevel": "lineItem"
+    },
+    {
+        "key": "bcdStdFinalValue",
+        "value": "BCD HSN Amount",
+        "subSection": "BCD",
+        "primaryLevel": "lineItem"
+    },
+    {
+        "key": "bcdStdCalcFlg",
+        "value": "BCD HSN Flag",
+        "subSection": "BCD",
+        "primaryLevel": "lineItem"
+    },
+    {
+        "key": "acdStdApplRate",
+        "value": "Customs Additional Duty HSN Rate",
+        "subSection": "Customs Additional Duty",
+        "primaryLevel": "lineItem"
+    },
+    {
+        "key": "acdStdApplAmount",
+        "value": "Customs Additional Duty HSN Specific Amount",
+        "subSection": "Customs Additional Duty",
+        "primaryLevel": "lineItem"
+    },
+    {
+        "key": "acdStdCalcAmnt",
+        "value": "Customs Additional Duty HSN Calculated Amount",
+        "subSection": "Customs Additional Duty",
+        "primaryLevel": "lineItem"
+    },
+    {
+        "key": "acdStdCalcUqc",
+        "value": "Customs Additional Duty HSN Specific UQC",
+        "subSection": "Customs Additional Duty",
+        "primaryLevel": "lineItem"
+    },
+    {
+        "key": "acdStdFinalValue",
+        "value": "Customs Additional Duty HSN Amount",
+        "subSection": "Customs Additional Duty",
+        "primaryLevel": "lineItem"
+    },
+    {
+        "key": "acdStdCalcFlg",
+        "value": "Customs Additional Duty HSN Flag",
+        "subSection": "Customs Additional Duty",
+        "primaryLevel": "lineItem"
+    },
+    {
+        "key": "chCessStdApplRate",
+        "value": "Health Cess HSN Rate",
+        "subSection": "Health Cess Notification",
+        "primaryLevel": "lineItem"
+    },
+    {
+        "key": "chCessStdApplAmount",
+        "value": "Health Cess HSN Specific Amount",
+        "subSection": "Health Cess Notification",
+        "primaryLevel": "lineItem"
+    },
+    {
+        "key": "chCessStdCalcAmnt",
+        "value": "Health Cess HSN Calculated Amount",
+        "subSection": "Health Cess Notification",
+        "primaryLevel": "lineItem"
+    },
+    {
+        "key": "chCessStdCalcUqc",
+        "value": "Health Cess HSN Specific UQC",
+        "subSection": "Health Cess Notification",
+        "primaryLevel": "lineItem"
+    },
+    {
+        "key": "chCessStdFinalValue",
+        "value": "Health Cess HSN Amount",
+        "subSection": "Health Cess Notification",
+        "primaryLevel": "lineItem"
+    },
+    {
+        "key": "chCessStdCalcFlg",
+        "value": "Health Cess HSN Flag",
+        "subSection": "Health Cess Notification",
+        "primaryLevel": "lineItem"
+    },
+    {
+        "key": "caidcStdApplRate",
+        "value": "CAIDC HSN Rate",
+        "subSection": "CAIDC",
+        "primaryLevel": "lineItem"
+    },
+    {
+        "key": "caidcStdApplAmount",
+        "value": "CAIDC HSN Specific Amount",
+        "subSection": "CAIDC",
+        "primaryLevel": "lineItem"
+    },
+    {
+        "key": "caidcStdCalcAmnt",
+        "value": "CAIDC HSN Calculated Amount",
+        "subSection": "CAIDC",
+        "primaryLevel": "lineItem"
+    },
+    {
+        "key": "caidcStdCalcUqc",
+        "value": "CAIDC HSN Specific UQC",
+        "subSection": "CAIDC",
+        "primaryLevel": "lineItem"
+    },
+    {
+        "key": "caidcStdFinalValue",
+        "value": "CAIDC HSN Amount",
+        "subSection": "CAIDC",
+        "primaryLevel": "lineItem"
+    },
+    {
+        "key": "caidcStdCalcFlg",
+        "value": "CAIDC HSN Flag",
+        "subSection": "CAIDC",
+        "primaryLevel": "lineItem"
+    },
+    {
+        "key": "swsStdApplRate",
+        "value": "SWS HSN Rate",
+        "subSection": "SWS Notification",
+        "primaryLevel": "lineItem"
+    },
+    {
+        "key": "swsStdApplAmount",
+        "value": "SWS HSN Specific Amount",
+        "subSection": "SWS Notification",
+        "primaryLevel": "lineItem"
+    },
+    {
+        "key": "swsStdCalcAmnt",
+        "value": "SWS HSN Calculated Amount",
+        "subSection": "SWS Notification",
+        "primaryLevel": "lineItem"
+    },
+    {
+        "key": "swsStdCalcUqc",
+        "value": "SWS HSN UQC",
+        "subSection": "SWS Notification",
+        "primaryLevel": "lineItem"
+    },
+    {
+        "key": "swsStdFinalValue",
+        "value": "SWS HSN Amount",
+        "subSection": "SWS Notification",
+        "primaryLevel": "lineItem"
+    },
+    {
+        "key": "swsStdCalcFlg",
+        "value": "SWS HSN Flag",
+        "subSection": "SWS Notification",
+        "primaryLevel": "lineItem"
+    },
+    {
+        "key": "nccdStdApplRate",
+        "value": "NCCD HSN Rate",
+        "subSection": "NCCD",
+        "primaryLevel": "lineItem"
+    },
+    {
+        "key": "nccdStdApplAmount",
+        "value": "NCCD HSN Specific Amount",
+        "subSection": "NCCD",
+        "primaryLevel": "lineItem"
+    },
+    {
+        "key": "nccdStdCalcAmnt",
+        "value": "NCCD HSN Calculated Amount",
+        "subSection": "NCCD",
+        "primaryLevel": "lineItem"
+    },
+    {
+        "key": "nccdStdCalcUqc",
+        "value": "NCCD HSN Specific UQC",
+        "subSection": "NCCD",
+        "primaryLevel": "lineItem"
+    },
+    {
+        "key": "nccdStdFinalValue",
+        "value": "NCCD HSN Amount",
+        "subSection": "NCCD",
+        "primaryLevel": "lineItem"
+    },
+    {
+        "key": "nccdStdCalcFlg",
+        "value": "NCCD HSN Flag",
+        "subSection": "NCCD",
+        "primaryLevel": "lineItem"
+    },
+    {
+        "key": "cvdStdApplRate",
+        "value": "Addl Duty(Excise) HSN Rate",
+        "subSection": "Addl Duty(Excise)",
+        "primaryLevel": "lineItem"
+    },
+    {
+        "key": "cvdStdApplAmount",
+        "value": "Addl Duty(Excise) HSN Specific Amount",
+        "subSection": "Addl Duty(Excise)",
+        "primaryLevel": "lineItem"
+    },
+    {
+        "key": "cvdStdCalcAmnt",
+        "value": "Addl Duty(Excise) HSN Calculated Amount",
+        "subSection": "Addl Duty(Excise)",
+        "primaryLevel": "lineItem"
+    },
+    {
+        "key": "cvdStdCalcUqc",
+        "value": "Addl Duty(Excise) HSN Specific UQC",
+        "subSection": "Addl Duty(Excise)",
+        "primaryLevel": "lineItem"
+    },
+    {
+        "key": "cvdStdFinalValue",
+        "value": "Addl Duty(Excise) HSN Amount",
+        "subSection": "Addl Duty(Excise)",
+        "primaryLevel": "lineItem"
+    },
+    {
+        "key": "cvdStdCalcFlg",
+        "value": "Addl Duty(Excise) HSN Flag",
+        "subSection": "Addl Duty(Excise)",
+        "primaryLevel": "lineItem"
+    },
+    {
+        "key": "ad1StdApplRate",
+        "value": "Addl Duty of Excise (GSI) HSN Rate",
+        "subSection": "Addl Duty of Excise (GSI)",
+        "primaryLevel": "lineItem"
+    },
+    {
+        "key": "ad1StdApplAmount",
+        "value": "Addl Duty of Excise (GSI) HSN Specific Amount",
+        "subSection": "Addl Duty of Excise (GSI)",
+        "primaryLevel": "lineItem"
+    },
+    {
+        "key": "ad1StdCalcAmnt",
+        "value": "Addl Duty of Excise (GSI) HSN Calculated Amount",
+        "subSection": "Addl Duty of Excise (GSI)",
+        "primaryLevel": "lineItem"
+    },
+    {
+        "key": "ad1StdCalcUqc",
+        "value": "Addl Duty of Excise (GSI) HSN Specific UQC",
+        "subSection": "Addl Duty of Excise (GSI)",
+        "primaryLevel": "lineItem"
+    },
+    {
+        "key": "ad1StdFinalValue",
+        "value": "Addl Duty of Excise (GSI) HSN Amount",
+        "subSection": "Addl Duty of Excise (GSI)",
+        "primaryLevel": "lineItem"
+    },
+    {
+        "key": "ad1StdCalcFlg",
+        "value": "Addl Duty of Excise (GSI) HSN Flag",
+        "subSection": "Addl Duty of Excise (GSI)",
+        "primaryLevel": "lineItem"
+    },
+    {
+        "key": "healthCessStdApplRate",
+        "value": "Excise Health Cess HSN Rate",
+        "subSection": "Excise Health Cess",
+        "primaryLevel": "lineItem"
+    },
+    {
+        "key": "healthCessStdApplAmount",
+        "value": "Excise Health Cess HSN Specific Amount",
+        "subSection": "Excise Health Cess",
+        "primaryLevel": "lineItem"
+    },
+    {
+        "key": "healthCessStdCalcAmnt",
+        "value": "Excise Health Cess HSN Calculated Amount",
+        "subSection": "Excise Health Cess",
+        "primaryLevel": "lineItem"
+    },
+    {
+        "key": "healthCessStdCalcUqc",
+        "value": "Excise Health Cess HSN Specific UQC",
+        "subSection": "Excise Health Cess",
+        "primaryLevel": "lineItem"
+    },
+    {
+        "key": "healthCessStdFinalValue",
+        "value": "Excise Health Cess HSN Amount",
+        "subSection": "Excise Health Cess",
+        "primaryLevel": "lineItem"
+    },
+    {
+        "key": "healthCessStdCalcFlg",
+        "value": "Excise Health Cess HSN Flag",
+        "subSection": "Excise Health Cess",
+        "primaryLevel": "lineItem"
+    },
+    {
+        "key": "cessStdApplRate",
+        "value": "Excise Cess HSN Rate",
+        "subSection": "Excise Cess",
+        "primaryLevel": "lineItem"
+    },
+    {
+        "key": "cessStdApplAmount",
+        "value": "Excise Cess HSN Specific Amount",
+        "subSection": "Excise Cess",
+        "primaryLevel": "lineItem"
+    },
+    {
+        "key": "cessStdCalcAmnt",
+        "value": "Excise Cess HSN Calculated Amount",
+        "subSection": "Excise Cess",
+        "primaryLevel": "lineItem"
+    },
+    {
+        "key": "cessStdFinalValue",
+        "value": "Excise Cess HSN Amount",
+        "subSection": "Excise Cess",
+        "primaryLevel": "lineItem"
+    },
+    {
+        "key": "cessStdCalcUqc",
+        "value": "Excise Cess HSN Specific UQC",
+        "subSection": "Excise Cess",
+        "primaryLevel": "lineItem"
+    },
+    {
+        "key": "cessStdCalcFlg",
+        "value": "Excise Cess HSN Flag",
+        "subSection": "Excise Cess",
+        "primaryLevel": "lineItem"
+    },
+    {
+        "key": "eaidcStdApplRate",
+        "value": "Excise Agri Infra Cess HSN Rate",
+        "subSection": "Excise Agri infra Cess",
+        "primaryLevel": "lineItem"
+    },
+    {
+        "key": "eaidcStdApplAmount",
+        "value": "Excise Agri Infra Cess HSN Specific Amount",
+        "subSection": "Excise Agri infra Cess",
+        "primaryLevel": "lineItem"
+    },
+    {
+        "key": "eaidcStdCalcAmnt",
+        "value": "Excise Agri Infra Cess HSN Calculated Amount",
+        "subSection": "Excise Agri infra Cess",
+        "primaryLevel": "lineItem"
+    },
+    {
+        "key": "eaidcStdFinalValue",
+        "value": "Excise Agri Infra Cess HSN Amount",
+        "subSection": "Excise Agri infra Cess",
+        "primaryLevel": "lineItem"
+    },
+    {
+        "key": "eaidcStdCalcUqc",
+        "value": "Excise Agri Infra Cess HSN Specific UQC",
+        "subSection": "Excise Agri infra Cess",
+        "primaryLevel": "lineItem"
+    },
+    {
+        "key": "eaidcStdCalcFlg",
+        "value": "Excise Agri Infra Cess HSN Flag",
+        "subSection": "Excise Agri infra Cess",
+        "primaryLevel": "lineItem"
+    }
+]

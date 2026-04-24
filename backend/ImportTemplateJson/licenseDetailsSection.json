@@ -1,0 +1,26 @@
+[
+    {
+        "key": "licenceRegistrationNo",
+        "value": "License Registration No",
+        "subSection": "License Details",
+        "primaryLevel": "lineItem"
+    },
+    {
+        "key": "itemSlNoInLicense",
+        "value": "Item Sr No In License",
+        "subSection": "License Details",
+        "primaryLevel": "lineItem"
+    },
+    {
+        "key": "debitUom",
+        "value": "Debit Uom",
+        "subSection": "License Details",
+        "primaryLevel": "lineItem"
+    },
+    {
+        "key": "debitDuty",
+        "value": "Debit Duty",
+        "subSection": "License Details",
+        "primaryLevel": "lineItem"
+    }
+]

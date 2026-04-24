@@ -1,0 +1,38 @@
+[
+    {
+        "key": "controlTypeCode",
+        "value": "Control Type Code",
+        "subSection": "Single Window Control",
+        "primaryLevel": "lineItem"
+    },
+    {
+        "key": "location",
+        "value": "Location",
+        "subSection": "Single Window Control",
+        "primaryLevel": "lineItem"
+    },
+    {
+        "key": "startDate",
+        "value": "Start Date",
+        "subSection": "Single Window Control",
+        "primaryLevel": "lineItem"
+    },
+    {
+        "key": "endDate",
+        "value": "End Date",
+        "subSection": "Single Window Control",
+        "primaryLevel": "lineItem"
+    },
+    {
+        "key": "resultCode",
+        "value": "Result Code",
+        "subSection": "Single Window Control",
+        "primaryLevel": "lineItem"
+    },
+    {
+        "key": "resultText",
+        "value": "Result Text",
+        "subSection": "Single Window Control",
+        "primaryLevel": "lineItem"
+    }
+]

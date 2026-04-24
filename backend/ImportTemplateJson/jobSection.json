@@ -1,0 +1,518 @@
+[
+    {
+        "key": "jobNo",
+        "value": "Job Number",
+        "subSection": "Job Details",
+        "primaryLevel": "job"
+    },
+    {
+        "key": "jobStatus",
+        "value": "Job Status",
+        "subSection": "Job Details",
+        "primaryLevel": "job"
+    },
+    {
+        "key": "modeOfTransport",
+        "value": "Mode Of Transport",
+        "subSection": "Job Details",
+        "primaryLevel": "job"
+    },
+    {
+        "key": "customsHouseCode",
+        "value": "Customs House Code",
+        "subSection": "Job Details",
+        "primaryLevel": "job"
+    },
+    {
+        "key": "transactionRefNo",
+        "value": "Transaction Ref Number",
+        "subSection": "Job Details",
+        "primaryLevel": "job"
+    },
+    {
+        "key": "beType",
+        "value": "BE Type",
+        "subSection": "Job Details",
+        "primaryLevel": "job"
+    },
+    {
+        "key": "zBeType",
+        "value": "Z BE Type",
+        "subSection": "Job Details",
+        "primaryLevel": "job"
+    },
+    {
+        "key": "customerRefNo",
+        "value": "Customer Ref No",
+        "subSection": "Job Details",
+        "primaryLevel": "job"
+    },
+    {
+        "key": "beNo",
+        "value": "BE Number",
+        "subSection": "Job Details",
+        "primaryLevel": "job"
+    },
+    {
+        "key": "beDate",
+        "value": "BE Date",
+        "subSection": "Job Details",
+        "primaryLevel": "job"
+    },
+    {
+        "key": "totalAssessableValue",
+        "value": "Total Assessable Value",
+        "subSection": "Job Details",
+        "primaryLevel": "job"
+    },
+    {
+        "key": "totalDuty",
+        "value": "Total Duty",
+        "subSection": "Job Details",
+        "primaryLevel": "lineItem"
+    },
+    {
+        "key": "totaljobValueInr",
+        "value": "Total job Value in INR",
+        "subSection": "Job Details",
+        "primaryLevel": "job"
+    },
+    {
+        "key": "totalFreightInInr",
+        "value": "Total Freight Amount in INR",
+        "subSection": "Job Details",
+        "primaryLevel": "job"
+    },
+    {
+        "key": "totalInsuranceInInr",
+        "value": "Total Insurance Amount in INR",
+        "subSection": "Job Details",
+        "primaryLevel": "job"
+    },
+    {
+        "key": "igmGrossTotalWeight",
+        "value": "IGM Total Gross weight",
+        "subSection": "Job Details",
+        "primaryLevel": "job"
+    },
+    {
+        "key": "igstTotalAssessableValue",
+        "value": "Igst Total Assessable Value",
+        "subSection": "Job Details",
+        "primaryLevel": "job"
+    },
+    {
+        "key": "beGrossTotal",
+        "value": "BE Gross Total",
+        "subSection": "Job Details",
+        "primaryLevel": "job"
+    },
+    {
+        "key": "cbName",
+        "value": "CB Name",
+        "subSection": "CB Details",
+        "primaryLevel": "job"
+    },
+    {
+        "key": "cbBranch",
+        "value": "CB Branch",
+        "subSection": "CB Details",
+        "primaryLevel": "job"
+    },
+    {
+        "key": "cbCity",
+        "value": "CB City",
+        "subSection": "CB Details",
+        "primaryLevel": "job"
+    },
+    {
+        "key": "cbAddressLine",
+        "value": "CB Address Line",
+        "subSection": "CB Details",
+        "primaryLevel": "job"
+    },
+    {
+        "key": "cbState",
+        "value": "CB State",
+        "subSection": "CB Details",
+        "primaryLevel": "job"
+    },
+    {
+        "key": "cbCountry",
+        "value": "CB Country",
+        "subSection": "CB Details",
+        "primaryLevel": "job"
+    },
+    {
+        "key": "cbPincode",
+        "value": "CB Pincode",
+        "subSection": "CB Details",
+        "primaryLevel": "job"
+    },
+    {
+        "key": "cbCode",
+        "value": "CB Code",
+        "subSection": "CB Details",
+        "primaryLevel": "job"
+    },
+    {
+        "key": "cbBranchCode",
+        "value": "CB Branch Code",
+        "subSection": "CB Details",
+        "primaryLevel": "job"
+    },
+    {
+        "key": "aeoRegistrationNo",
+        "value": "AEO Registration No",
+        "subSection": "CB Details",
+        "primaryLevel": "job"
+    },
+    {
+        "key": "cbAeoRole",
+        "value": "CB AEO Role",
+        "subSection": "CB Details",
+        "primaryLevel": "job"
+    },
+    {
+        "key": "cbIcegateId",
+        "value": "CB Icegate Id",
+        "subSection": "CB Details",
+        "primaryLevel": "job"
+    },
+    {
+        "key": "cbSubmittedBy",
+        "value": "CB Submitted By",
+        "subSection": "CB Details",
+        "primaryLevel": "job"
+    },
+    {
+        "key": "supplierName",
+        "value": "Supplier Name",
+        "subSection": "Job Supplier Details",
+        "primaryLevel": "job"
+    },
+    {
+        "key": "supplierId",
+        "value": "Supplier Id",
+        "subSection": "Job Supplier Details",
+        "primaryLevel": "job"
+    },
+    {
+        "key": "supplierBranch",
+        "value": "Supplier Branch",
+        "subSection": "Job Supplier Details",
+        "primaryLevel": "job"
+    },
+    {
+        "key": "supplierAddress1",
+        "value": "Supplier Address 1",
+        "subSection": "Job Supplier Details",
+        "primaryLevel": "job"
+    },
+    {
+        "key": "supplierAddress2",
+        "value": "Supplier Address 2",
+        "subSection": "Job Supplier Details",
+        "primaryLevel": "job"
+    },
+    {
+        "key": "supplierAddress3",
+        "value": "Supplier Address 3",
+        "subSection": "Job Supplier Details",
+        "primaryLevel": "job"
+    },
+    {
+        "key": "supplierCity",
+        "value": "Supplier City",
+        "subSection": "Job Supplier Details",
+        "primaryLevel": "job"
+    },
+    {
+        "key": "supplierState",
+        "value": "Supplier State",
+        "subSection": "Job Supplier Details",
+        "primaryLevel": "job"
+    },
+    {
+        "key": "supplierPinCode",
+        "value": "Supplier Pin Code",
+        "subSection": "Job Supplier Details",
+        "primaryLevel": "job"
+    },
+    {
+        "key": "supplierCountry",
+        "value": "Supplier Country",
+        "subSection": "Job Supplier Details",
+        "primaryLevel": "job"
+    },
+    {
+        "key": "importerName",
+        "value": "Importer Name",
+        "subSection": "Job Import Details",
+        "primaryLevel": "job"
+    },
+    {
+        "key": "importerId",
+        "value": "Importer Id",
+        "subSection": "Job Import Details",
+        "primaryLevel": "job"
+    },
+    {
+        "key": "importerBranch",
+        "value": "Importer Branch",
+        "subSection": "Job Import Details",
+        "primaryLevel": "job"
+    },
+    {
+        "key": "importerIec",
+        "value": "Importer IEC",
+        "subSection": "Job Import Details",
+        "primaryLevel": "job"
+    },
+    {
+        "key": "importerPanNo",
+        "value": "Importer PAN No",
+        "subSection": "Job Import Details",
+        "primaryLevel": "job"
+    },
+    {
+        "key": "importerAddressLine1",
+        "value": "Importer Address Line 1",
+        "subSection": "Job Import Details",
+        "primaryLevel": "job"
+    },
+    {
+        "key": "importerAddressLine2",
+        "value": "Importer Address Line 2",
+        "subSection": "Job Import Details",
+        "primaryLevel": "job"
+    },
+    {
+        "key": "importerCity",
+        "value": "Importer City",
+        "subSection": "Job Import Details",
+        "primaryLevel": "job"
+    },
+    {
+        "key": "importerState",
+        "value": "Importer State",
+        "subSection": "Job Import Details",
+        "primaryLevel": "job"
+    },
+    {
+        "key": "importerPincode",
+        "value": "Importer Pincode",
+        "subSection": "Job Import Details",
+        "primaryLevel": "job"
+    },
+    {
+        "key": "importerCountry",
+        "value": "Importer Country",
+        "subSection": "Job Import Details",
+        "primaryLevel": "job"
+    },
+    {
+        "key": "adCode",
+        "value": "AD Code",
+        "subSection": "Job Import Details",
+        "primaryLevel": "job"
+    },
+    {
+        "key": "importType",
+        "value": "Import Type",
+        "subSection": "Job Import Details",
+        "primaryLevel": "job"
+    },
+    {
+        "key": "customerIcegateId",
+        "value": "Importer Icegate ID",
+        "subSection": "Job Import Details",
+        "primaryLevel": "job"
+    },
+    {
+        "key": "aeoStatusCategory",
+        "value": "AEO Status/Category",
+        "subSection": "Job Import Details",
+        "primaryLevel": "job"
+    },
+    {
+        "key": "portOfOrigin",
+        "value": "Port of Origin",
+        "subSection": "Shipment Details",
+        "primaryLevel": "job"
+    },
+    {
+        "key": "countryOfOrigin",
+        "value": "Country of Origin",
+        "subSection": "Shipment Details",
+        "primaryLevel": "lineItem"
+    },
+    {
+        "key": "countryOfConsignment",
+        "value": "Country of Consignment",
+        "subSection": "Shipment Details",
+        "primaryLevel": "job"
+    },
+    {
+        "key": "portOfShipment",
+        "value": "Port of Shipment",
+        "subSection": "Shipment Details",
+        "primaryLevel": "job"
+    },
+    {
+        "key": "ucrNo",
+        "value": "UCR Number",
+        "subSection": "Shipment Details",
+        "primaryLevel": "job"
+    },
+    {
+        "key": "ucrType",
+        "value": "UCR Type",
+        "subSection": "Shipment Details",
+        "primaryLevel": "job"
+    },
+    {
+        "key": "warehouseBeNo",
+        "value": "Warehouse BE Number",
+        "subSection": "Warehouse Details",
+        "primaryLevel": "job"
+    },
+    {
+        "key": "warehouseCode",
+        "value": "Warehouse Code",
+        "subSection": "Warehouse Details",
+        "primaryLevel": "job"
+    },
+    {
+        "key": "customsSiteID",
+        "value": "Customs Site ID",
+        "subSection": "Warehouse Details",
+        "primaryLevel": "job"
+    },
+    {
+        "key": "warehouseBeDate",
+        "value": "Warehouse BE Date",
+        "subSection": "Warehouse Details",
+        "primaryLevel": "job"
+    },
+    {
+        "key": "noOfPackagesReleased",
+        "value": "Number of Packages Released",
+        "subSection": "Warehouse Details",
+        "primaryLevel": "job"
+    },
+    {
+        "key": "packageCode",
+        "value": "Package Code",
+        "subSection": "Warehouse Details",
+        "primaryLevel": "job"
+    },
+    {
+        "key": "grossWeight",
+        "value": "Gross Weight",
+        "subSection": "Warehouse Details",
+        "primaryLevel": "job"
+    },
+    {
+        "key": "uom",
+        "value": "Warehouse UOM",
+        "subSection": "Warehouse Details",
+        "primaryLevel": "lineItem"
+    },
+    {
+        "key": "priorBe",
+        "value": "Prior BE",
+        "subSection": "Shipment Details",
+        "primaryLevel": "job"
+    },
+    {
+        "key": "kachchabe",
+        "value": "Kachcha BE",
+        "subSection": "Shipment Details",
+        "primaryLevel": "job"
+    },
+    {
+        "key": "hssTransaction",
+        "value": "HSS Transaction",
+        "subSection": "Shipment Details",
+        "primaryLevel": "job"
+    },
+    {
+        "key": "greenChannel",
+        "value": "Green Channel",
+        "subSection": "Shipment Details",
+        "primaryLevel": "job"
+    },
+    {
+        "key": "section48",
+        "value": "Section 48",
+        "subSection": "Shipment Details",
+        "primaryLevel": "job"
+    },
+    {
+        "key": "lateFilingReason",
+        "value": "Section 48 Reason/Late Filing Reason",
+        "subSection": "Shipment Details",
+        "primaryLevel": "job"
+    },
+    {
+        "key": "firstCheckRequested",
+        "value": "First Check Requested",
+        "subSection": "Shipment Details",
+        "primaryLevel": "job"
+    },
+    {
+        "key": "firstCheckReason",
+        "value": "First Check Reason",
+        "subSection": "Shipment Details",
+        "primaryLevel": "job"
+    },
+    {
+        "key": "provisionalAssessment",
+        "value": "Provisional Assessment",
+        "subSection": "Shipment Details",
+        "primaryLevel": "job"
+    },
+    {
+        "key": "provisionalAssessmentReason",
+        "value": "Provisional Assessment Reason",
+        "subSection": "Shipment Details",
+        "primaryLevel": "job"
+    },
+    {
+        "key": "paymentMethodCode",
+        "value": "Payment Method Code",
+        "subSection": "Miscellaneous",
+        "primaryLevel": "job"
+    },
+    {
+        "key": "miscLoad",
+        "value": "Miscellaneous Load",
+        "subSection": "Miscellaneous",
+        "primaryLevel": "job"
+    },
+    {
+        "key": "Remarks",
+        "value": "Remarks",
+        "subSection": "Miscellaneous",
+        "primaryLevel": "job"
+    },
+    {
+        "key": "additionalChargesHSS",
+        "value": "Additional Charges HSS",
+        "subSection": "Miscellaneous",
+        "primaryLevel": "job"
+    },
+    {
+        "key": "emailSubjectLine",
+        "value": "Email Subject Line",
+        "subSection": "Miscellaneous",
+        "primaryLevel": "job"
+    },
+    {
+        "key": "latestEmailDateAndTime",
+        "value": "Latest Email Date and Time",
+        "subSection": "Miscellaneous",
+        "primaryLevel": "job"
+    }
+]

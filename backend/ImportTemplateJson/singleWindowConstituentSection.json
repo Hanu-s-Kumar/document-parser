@@ -1,0 +1,38 @@
+[
+    {
+        "key": "constituentSlNo",
+        "value": "Constituent Sr No",
+        "subSection": "Single Window Constituent",
+        "primaryLevel": "lineItem"
+    },
+    {
+        "key": "elementName",
+        "value": "Element Name",
+        "subSection": "Single Window Constituent",
+        "primaryLevel": "lineItem"
+    },
+    {
+        "key": "code",
+        "value": "Code",
+        "subSection": "Single Window Constituent",
+        "primaryLevel": "lineItem"
+    },
+    {
+        "key": "percentage",
+        "value": "Percentage",
+        "subSection": "Single Window Constituent",
+        "primaryLevel": "lineItem"
+    },
+    {
+        "key": "yieldPercentage",
+        "value": "Yield Percentage",
+        "subSection": "Single Window Constituent",
+        "primaryLevel": "lineItem"
+    },
+    {
+        "key": "activeIngredient",
+        "value": "Active Ingredient",
+        "subSection": "Single Window Constituent",
+        "primaryLevel": "lineItem"
+    }
+]

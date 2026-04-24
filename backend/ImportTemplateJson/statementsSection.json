@@ -1,0 +1,20 @@
+[
+    {
+        "key": "statementCode",
+        "value": "Statement Code",
+        "subSection": "Statements",
+        "primaryLevel": "common table"
+    },
+    {
+        "key": "statementText",
+        "value": "Statement Text",
+        "subSection": "Statements",
+        "primaryLevel": "common table"
+    },
+    {
+        "key": "statementType",
+        "value": "Statement Type",
+        "subSection": "Statements",
+        "primaryLevel": "common table"
+    }
+]

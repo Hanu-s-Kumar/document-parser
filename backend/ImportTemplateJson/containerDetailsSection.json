@@ -1,0 +1,32 @@
+[
+    {
+        "key": "containerNo",
+        "value": "Container No",
+        "subSection": "Container Details",
+        "primaryLevel": "job"
+    },
+    {
+        "key": "sealNo",
+        "value": "Seal No",
+        "subSection": "Container Details",
+        "primaryLevel": "job"
+    },
+    {
+        "key": "lclOrFcl",
+        "value": "LCL/FCL",
+        "subSection": "Container Details",
+        "primaryLevel": "job"
+    },
+    {
+        "key": "type",
+        "value": "Type",
+        "subSection": "Container Details",
+        "primaryLevel": "job"
+    },
+    {
+        "key": "truckNo",
+        "value": "Truck No",
+        "subSection": "Container Details",
+        "primaryLevel": "job"
+    }
+]

@@ -1,0 +1,50 @@
+[
+    {
+        "key": "pgaCd",
+        "value": "Pga Code",
+        "subSection": "Single Window Info",
+        "primaryLevel": "lineItem"
+    },
+    {
+        "key": "infoType",
+        "value": "Info Type",
+        "subSection": "Single Window Info",
+        "primaryLevel": "lineItem"
+    },
+    {
+        "key": "infoQfr",
+        "value": "Info Qfr",
+        "subSection": "Single Window Info",
+        "primaryLevel": "lineItem"
+    },
+    {
+        "key": "infoCode",
+        "value": "Info Code",
+        "subSection": "Single Window Info",
+        "primaryLevel": "lineItem"
+    },
+    {
+        "key": "infoText",
+        "value": "Info Text",
+        "subSection": "Single Window Info",
+        "primaryLevel": "lineItem"
+    },
+    {
+        "key": "infoDate",
+        "value": "Info Date",
+        "subSection": "Single Window Info",
+        "primaryLevel": "lineItem"
+    },
+    {
+        "key": "infoMsr",
+        "value": "Info msr",
+        "subSection": "Single Window Info",
+        "primaryLevel": "lineItem"
+    },
+    {
+        "key": "infoUqc",
+        "value": "Info UQC",
+        "subSection": "Single Window Info",
+        "primaryLevel": "lineItem"
+    }
+]

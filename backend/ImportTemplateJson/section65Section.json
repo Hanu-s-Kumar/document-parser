@@ -1,0 +1,44 @@
+[
+    {
+        "key": "section65GstInvoiceDate",
+        "value": "GST Invoice Date",
+        "subSection": "Section 65",
+        "primaryLevel": "lineItem"
+    },
+    {
+        "key": "section65GstInvoiceNo",
+        "value": "GST Invoice No",
+        "subSection": "Section 65",
+        "primaryLevel": "lineItem"
+    },
+    {
+        "key": "section65HSN",
+        "value": "Section 65 HSN",
+        "subSection": "Section 65",
+        "primaryLevel": "lineItem"
+    },
+    {
+        "key": "section65Description",
+        "value": "Section 65 Description",
+        "subSection": "Section 65",
+        "primaryLevel": "lineItem"
+    },
+    {
+        "key": "section65Quantity",
+        "value": "Section 65 Quantity",
+        "subSection": "Section 65",
+        "primaryLevel": "lineItem"
+    },
+    {
+        "key": "section65UnitQtyCode",
+        "value": "Unit Quantity Code",
+        "subSection": "Section 65",
+        "primaryLevel": "lineItem"
+    },
+    {
+        "key": "section65SrNoGSTInvoice",
+        "value": "Serial No of GST Invoice",
+        "subSection": "Section 65",
+        "primaryLevel": "lineItem"
+    }
+]
